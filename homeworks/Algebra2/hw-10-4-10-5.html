@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homework 10-4 to 10-5 (Algebra 2)</title>
+  <script>
+  /* =========================
+     Homework 10-4 to 10-5 — Trigonometric Functions and Radian Measure
+     SOURCE REFERENCES: Teacher's description of the lessons; no numbered source sets supplied.
+     All questions are model-authored:
+     Q1–4 geometric definitions, signs, tangent construction and undefined values;
+     Q5–10 exact values and mixed calculation;
+     Q11–15 reflection identities, reduction, complete revolutions, reverse reasoning;
+     Q16–20 radian measure, conversions, arc lengths and synthesis.
+     IMAGE FILES: None. No static figures or external image files required.
+     Q1 and Q3 contain model-authored live SVG/JavaScript constructions rather than static figures.
+     Static-image naming rule if later needed: user figures use source exercise number;
+     generated PNGs use chapter-section-final-question number, alongside the HTML.
+     File uses first section number 10-4 to preserve hw_x_y.html naming convention.
+     ========================= */
+  window.homeworkData = {
+    classId: "Algebra2",
+    id: "Homework 10-4 to 10-5",
+    title: "Homework 10-4 to 10-5 — Trigonometric Functions and Radian Measure",
+    graphics: String.raw``,
+    answerKey: ["C", "E", "A", "D", "B", "F", "A", "D", "C", "E", "B", "F", "D", "B", "C", "F", "A", "D", "B", "E"],
+    questions: [
+      /* Q1 */
+      {
+        stem: String.raw`<p>Move the point around the unit circle in Figure 1. Suppose \(90^\circ<x<180^\circ\). Which signs do \(\sin x\), \(\cos x\) and \(\tan x\) have, respectively?</p>`,
+        media: String.raw`<figure><hw-unit-circle mode="full"></hw-unit-circle><figcaption>Figure 1. The unit circle and the tangent line at (1, 0).</figcaption></figure>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(+,\; +,\; +\right)\)`,
+          String.raw`\(\left(-,\; +,\; -\right)\)`,
+          String.raw`\(\left(+,\; -,\; -\right)\)`,
+          String.raw`\(\left(+,\; -,\; +\right)\)`,
+          String.raw`\(\left(-,\; -,\; +\right)\)`,
+          String.raw`\(\left(-,\; +,\; +\right)\)`
+        ]
+      },
+      /* Q2 */
+      {
+        stem: String.raw`<p>A point \(P=\left(-\frac35,\frac45\right)\) lies on the unit circle. The line through the origin and \(P\) meets the vertical tangent line at \((1,0)\) at a point \(T\). Find the coordinates of \(T\).</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(1,\; \frac45\right)\)`,
+          String.raw`\(\left(1,\; -\frac34\right)\)`,
+          String.raw`\(\left(1,\; \frac43\right)\)`,
+          String.raw`\(\left(1,\; -\frac45\right)\)`,
+          String.raw`\(\left(1,\; -\frac43\right)\)`,
+          String.raw`\(\left(1,\; \frac34\right)\)`
+        ]
+      },
+      /* Q3 */
+      {
+        stem: String.raw`<p>In Figure 2, move \(x\) towards \(90^\circ\), first from smaller values and then from larger values. Which statement describes \(\tan x\) correctly?</p>`,
+        media: String.raw`<figure><hw-unit-circle mode="near"></hw-unit-circle><figcaption>Figure 2. Examine the two sides of 90°.</figcaption></figure>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`It becomes arbitrarily large and positive on the first side, and arbitrarily large in magnitude and negative on the second side. It is undefined at \(90^\circ\).`,
+          String.raw`It becomes arbitrarily large and negative on the first side, and arbitrarily large and positive on the second side. It is undefined at \(90^\circ\).`,
+          String.raw`It becomes arbitrarily large and positive on both sides. It is undefined at \(90^\circ\).`,
+          String.raw`It becomes arbitrarily large and negative on both sides. It is undefined at \(90^\circ\).`,
+          String.raw`It approaches \(1\) on the first side and \(-1\) on the second side. It is undefined at \(90^\circ\).`,
+          String.raw`It becomes arbitrarily large and positive on the first side, and arbitrarily large in magnitude and negative on the second side. It equals \(0\) at \(90^\circ\).`
+        ]
+      },
+      /* Q4 */
+      {
+        stem: String.raw`<p>Find, in the given order, the values of \(\sin 270^\circ\), \(\cos 180^\circ\), \(\tan 360^\circ\) and \(\tan 270^\circ\).</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(-1,\; -1,\; \text{undefined},\; 0\right)\)`,
+          String.raw`\(\left(0,\; -1,\; 0,\; \text{undefined}\right)\)`,
+          String.raw`\(\left(-1,\; 1,\; 0,\; \text{undefined}\right)\)`,
+          String.raw`\(\left(-1,\; -1,\; 0,\; \text{undefined}\right)\)`,
+          String.raw`\(\left(1,\; -1,\; 0,\; \text{undefined}\right)\)`,
+          String.raw`\(\left(-1,\; -1,\; 0,\; 0\right)\)`
+        ]
+      },
+      /* Q5 */
+      {
+        stem: String.raw`<p>Find the ordered triple \(\bigl(\sin 120^\circ,\;\cos 120^\circ,\;\tan 120^\circ\bigr)\). Give exact values.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(\frac12,\; -\frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(\frac{\sqrt3}{2},\; -\frac12,\; -\sqrt3\right)\)`,
+          String.raw`\(\left(\frac{\sqrt3}{2},\; \frac12,\; \sqrt3\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt3}{2},\; -\frac12,\; \sqrt3\right)\)`,
+          String.raw`\(\left(\frac{\sqrt3}{2},\; -\frac12,\; \sqrt3\right)\)`,
+          String.raw`\(\left(-\frac12,\; \frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`
+        ]
+      },
+      /* Q6 */
+      {
+        stem: String.raw`<p>Find the ordered triple \(\bigl(\sin 225^\circ,\;\cos 225^\circ,\;\tan 225^\circ\bigr)\). Give exact values.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(\frac{\sqrt2}{2},\; \frac{\sqrt2}{2},\; 1\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt2}{2},\; \frac{\sqrt2}{2},\; -1\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt2}{2},\; -\frac{\sqrt2}{2},\; -1\right)\)`,
+          String.raw`\(\left(\frac{\sqrt2}{2},\; -\frac{\sqrt2}{2},\; -1\right)\)`,
+          String.raw`\(\left(-\frac12,\; -\frac12,\; 1\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt2}{2},\; -\frac{\sqrt2}{2},\; 1\right)\)`
+        ]
+      },
+      /* Q7 */
+      {
+        stem: String.raw`<p>Find the ordered triple \(\bigl(\sin 330^\circ,\;\cos 330^\circ,\;\tan 330^\circ\bigr)\). Give exact values.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(-\frac12,\; \frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(\frac12,\; \frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt3}{2},\; \frac12,\; -\sqrt3\right)\)`,
+          String.raw`\(\left(\frac12,\; -\frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(-\frac12,\; \frac{\sqrt3}{2},\; -\sqrt3\right)\)`,
+          String.raw`\(\left(-\frac12,\; -\frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`
+        ]
+      },
+      /* Q8 */
+      {
+        stem: String.raw`<p>Find the ordered triple \(\bigl(\sin (-150^\circ),\;\cos (-150^\circ),\;\tan (-150^\circ)\bigr)\). Give exact values.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(\frac12,\; -\frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(-\frac12,\; \frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt3}{2},\; -\frac12,\; \sqrt3\right)\)`,
+          String.raw`\(\left(-\frac12,\; -\frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(-\frac12,\; -\frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(\frac12,\; \frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`
+        ]
+      },
+      /* Q9 */
+      {
+        stem: String.raw`<p>Find the ordered triple \(\bigl(\sin (-315^\circ),\;\cos (-315^\circ),\;\tan (-315^\circ)\bigr)\). Give exact values.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(-\frac{\sqrt2}{2},\; \frac{\sqrt2}{2},\; -1\right)\)`,
+          String.raw`\(\left(\frac{\sqrt2}{2},\; -\frac{\sqrt2}{2},\; -1\right)\)`,
+          String.raw`\(\left(\frac{\sqrt2}{2},\; \frac{\sqrt2}{2},\; 1\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt2}{2},\; -\frac{\sqrt2}{2},\; 1\right)\)`,
+          String.raw`\(\left(\frac{\sqrt2}{2},\; \frac{\sqrt2}{2},\; -1\right)\)`,
+          String.raw`\(\left(\frac12,\; \frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`
+        ]
+      },
+      /* Q10 */
+      {
+        stem: String.raw`<p>Compute the exact value of \(\sin 300^\circ-\cos 240^\circ+\tan 135^\circ\).</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\frac{1-\sqrt3}{2}\)`,
+          String.raw`\(\frac{\sqrt3-1}{2}\)`,
+          String.raw`\(-\frac{\sqrt3+3}{2}\)`,
+          String.raw`\(\frac{3-\sqrt3}{2}\)`,
+          String.raw`\(-\frac{\sqrt3+1}{2}\)`,
+          String.raw`\(\frac{\sqrt3+1}{2}\)`
+        ]
+      },
+      /* Q11 */
+      {
+        stem: String.raw`<p>Let \(x\) be any number for which \(\tan x\) is defined. Which ordered triple equals \(\bigl(\sin(180^\circ+x),\;\cos(180^\circ+x),\;\tan(180^\circ+x)\bigr)\)?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(\sin x,\; -\cos x,\; -\tan x\right)\)`,
+          String.raw`\(\left(-\sin x,\; -\cos x,\; \tan x\right)\)`,
+          String.raw`\(\left(-\sin x,\; \cos x,\; -\tan x\right)\)`,
+          String.raw`\(\left(\sin x,\; \cos x,\; \tan x\right)\)`,
+          String.raw`\(\left(-\sin x,\; -\cos x,\; -\tan x\right)\)`,
+          String.raw`\(\left(\sin x,\; -\cos x,\; \tan x\right)\)`
+        ]
+      },
+      /* Q12 */
+      {
+        stem: String.raw`<p>Express \(\tan(-210^\circ)\) in terms of the tangent of a number between \(0^\circ\) and \(90^\circ\), without evaluating the tangent.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\tan 30^\circ\)`,
+          String.raw`\(-\tan 60^\circ\)`,
+          String.raw`\(\tan 45^\circ\)`,
+          String.raw`\(\tan 60^\circ\)`,
+          String.raw`\(-\tan 45^\circ\)`,
+          String.raw`\(-\tan 30^\circ\)`
+        ]
+      },
+      /* Q13 */
+      {
+        stem: String.raw`<p>Find the exact values of \(\sin 765^\circ\) and \(\cos(-510^\circ)\), in this order.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(\frac{\sqrt2}{2},\; \frac{\sqrt3}{2}\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt2}{2},\; -\frac{\sqrt3}{2}\right)\)`,
+          String.raw`\(\left(\frac{\sqrt2}{2},\; -\frac12\right)\)`,
+          String.raw`\(\left(\frac{\sqrt2}{2},\; -\frac{\sqrt3}{2}\right)\)`,
+          String.raw`\(\left(-\frac{\sqrt2}{2},\; \frac{\sqrt3}{2}\right)\)`,
+          String.raw`\(\left(\frac{\sqrt3}{2},\; -\frac{\sqrt2}{2}\right)\)`
+        ]
+      },
+      /* Q14 */
+      {
+        stem: String.raw`<p>A point on the unit circle is obtained by rotating through \(130^\circ\) from \((1,0)\). Which pair of rotations both give that same point?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(310^\circ,\; -50^\circ\right)\)`,
+          String.raw`\(\left(490^\circ,\; -230^\circ\right)\)`,
+          String.raw`\(\left(230^\circ,\; -130^\circ\right)\)`,
+          String.raw`\(\left(490^\circ,\; -130^\circ\right)\)`,
+          String.raw`\(\left(410^\circ,\; -310^\circ\right)\)`,
+          String.raw`\(\left(130^\circ,\; -490^\circ\right)\)`
+        ]
+      },
+      /* Q15 */
+      {
+        stem: String.raw`<p>Find all values of \(x\) satisfying \(\cos x=\cos 40^\circ\) and \(360^\circ<x<720^\circ\).</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(400^\circ\) only`,
+          String.raw`\(400^\circ,\;580^\circ\)`,
+          String.raw`\(400^\circ,\;680^\circ\)`,
+          String.raw`\(500^\circ,\;580^\circ\)`,
+          String.raw`\(400^\circ,\;500^\circ\)`,
+          String.raw`\(680^\circ\) only`
+        ]
+      },
+      /* Q16 */
+      {
+        stem: String.raw`<p>On a circle of radius \(r\), a positive rotation of less than one complete revolution determines an arc of length \(s\). Which condition means that the angle measures exactly one radian?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(s=2r\)`,
+          String.raw`\(s=\frac{\pi r}{2}\)`,
+          String.raw`\(s=1\) regardless of the radius`,
+          String.raw`\(s=\pi r\)`,
+          String.raw`\(s=\frac r2\)`,
+          String.raw`\(s=r\)`
+        ]
+      },
+      /* Q17 */
+      {
+        stem: String.raw`<p>Express \(210^\circ\) and \(-75^\circ\) in radians, in this order.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(\frac{7\pi}{6},\; -\frac{5\pi}{12}\right)\)`,
+          String.raw`\(\left(\frac{7\pi}{12},\; -\frac{5\pi}{12}\right)\)`,
+          String.raw`\(\left(\frac{7\pi}{6},\; -\frac{5\pi}{6}\right)\)`,
+          String.raw`\(\left(\frac{5\pi}{6},\; -\frac{5\pi}{12}\right)\)`,
+          String.raw`\(\left(\frac{7\pi}{6},\; \frac{5\pi}{12}\right)\)`,
+          String.raw`\(\left(\frac{7\pi}{3},\; -\frac{5\pi}{6}\right)\)`
+        ]
+      },
+      /* Q18 */
+      {
+        stem: String.raw`<p>Express \(\frac{7\pi}{6}\) and \(-\frac{11\pi}{4}\) in degrees, in this order. Do not replace either number with an equivalent rotation.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(210^\circ,\; -135^\circ\right)\)`,
+          String.raw`\(\left(105^\circ,\; -495^\circ\right)\)`,
+          String.raw`\(\left(210^\circ,\; 495^\circ\right)\)`,
+          String.raw`\(\left(210^\circ,\; -495^\circ\right)\)`,
+          String.raw`\(\left(420^\circ,\; -990^\circ\right)\)`,
+          String.raw`\(\left(210^\circ,\; 225^\circ\right)\)`
+        ]
+      },
+      /* Q19 */
+      {
+        stem: String.raw`<p>A central angle determines an arc of length 18 cm on a circle of radius 12 cm. The same angle determines an arc of length \(s\) on a circle of radius 5 cm.</p><p>Find the radian measure of the angle and the value of \(s\) in centimeters, in this order.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(\frac23,\; \frac{10}{3}\right)\)`,
+          String.raw`\(\left(\frac32,\; \frac{15}{2}\right)\)`,
+          String.raw`\(\left(\frac32,\; 18\right)\)`,
+          String.raw`\(\left(\frac23,\; \frac{15}{2}\right)\)`,
+          String.raw`\(\left(6,\; 30\right)\)`,
+          String.raw`\(\left(\frac{18}{5},\; 18\right)\)`
+        ]
+      },
+      /* Q20 */
+      {
+        stem: String.raw`<p>Find the exact values of \(\sin\left(-\frac{7\pi}{6}\right)\), \(\cos\left(-\frac{7\pi}{6}\right)\) and \(\tan\left(-\frac{7\pi}{6}\right)\), in this order.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(-\frac12,\; -\frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(\frac12,\; \frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(\frac{\sqrt3}{2},\; -\frac12,\; -\sqrt3\right)\)`,
+          String.raw`\(\left(\frac12,\; -\frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(\frac12,\; -\frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`,
+          String.raw`\(\left(-\frac12,\; \frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`
+        ]
+      }
+    ]
+  };
+  </script>
+  <script>
+  /* Interactive teaching construction. The shadow DOM keeps its controls separate
+     from the homework's answer controls and allows core-rich to mount it via innerHTML. */
+  class HWUnitCircle extends HTMLElement {
+    connectedCallback() {
+      if (this.shadowRoot) return;
+      const near = this.getAttribute('mode') === 'near';
+      const root = this.attachShadow({mode:'open'});
+      root.innerHTML = `
+      <style>
+        :host{display:block;max-width:660px;margin:0 auto;color:#26354a;font:14px/1.4 system-ui,sans-serif;text-align:left}
+        .panel{background:#fff;border:1px solid #cbd5e1;border-radius:12px;padding:12px;box-sizing:border-box}
+        svg{width:100%;height:auto;display:block;touch-action:none;user-select:none}
+        .controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px}
+        button{font:inherit;color:#26354a;background:#f8fafc;border:1px solid #94a3b8;border-radius:6px;padding:6px 10px;cursor:pointer;min-height:34px}
+        button:hover{background:#e2e8f0} button:focus-visible,input:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+        input[type=range]{flex:1;min-width:120px;accent-color:#475569;cursor:pointer}
+        .presets{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+        .readouts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0 0}
+        .readouts div{border:1px solid currentColor;border-radius:6px;padding:6px 3px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+        .cos{color:#1d4ed8}.sin{color:#b91c1c}.tan{color:#087344}
+        .hint{font-size:12px;color:#475569;margin:8px 0 0}
+        .angle{font-weight:650;font-variant-numeric:tabular-nums;min-width:68px;text-align:right}
+        @media(max-width:380px){.readouts div{font-size:12px}.panel{padding:6px}}
+      </style>
+      <div class="panel">
+      <svg viewBox="0 0 490 350" role="img" aria-label="Interactive unit circle with signed cosine, sine and tangent segments">
+        <defs>
+          <clipPath id="plot"><rect x="14" y="12" width="462" height="320" rx="3"/></clipPath>
+          <marker id="arcArrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#8b5b16"/></marker>
+        </defs>
+        <rect x="14" y="12" width="462" height="320" rx="3" fill="#f8fafc" stroke="#e2e8f0"/>
+        <g clip-path="url(#plot)">
+          <path d="M14 172H476 M245 12V332" fill="none" stroke="#64748b" stroke-width="1.3"/>
+          <circle cx="245" cy="172" r="66" fill="#fff" stroke="#334155" stroke-width="1.8"/>
+          <path d="M311 12V332" stroke="#15803d" stroke-width="1.5" stroke-dasharray="6 5"/>
+          <line id="extension" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+          <path id="arc" fill="none" stroke="#8b5b16" stroke-width="1.6" marker-end="url(#arcArrow)"/>
+          <line id="radius" x1="245" y1="172" stroke="#334155" stroke-width="2.1"/>
+          <line id="cosline" y1="172" y2="172" x1="245" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round"/>
+          <line id="sinline" y1="172" stroke="#b91c1c" stroke-width="4.5" stroke-linecap="round"/>
+          <line id="tanline" x1="311" y1="172" x2="311" stroke="#087344" stroke-width="4.5" stroke-linecap="round"/>
+          <circle id="p" r="5" fill="#172554" stroke="white" stroke-width="1.4"/>
+          <circle id="t" cx="311" r="5" fill="#087344" stroke="white" stroke-width="1.2"/>
+          <path id="offarrow" fill="#087344"/>
+        </g>
+        <g fill="#475569" font-size="12" font-family="system-ui,sans-serif">
+          <text x="464" y="163">X</text><text x="254" y="24">Y</text>
+          <text x="233" y="187">O</text><text x="167" y="190">−1</text>
+          <text x="252" y="104">1</text><text x="252" y="251">−1</text>
+          <text x="319" y="187">(1, 0)</text>
+          <text x="320" y="27" fill="#087344">X = 1</text>
+          <text id="plabel" font-weight="650" fill="#172554">P</text>
+          <text id="tlabel" font-weight="650" fill="#087344">T</text>
+          <text id="arclabel" fill="#8b5b16" font-style="italic">x</text>
+        </g>
+      </svg>
+      <div class="controls"><button id="play" type="button" aria-label="Play rotation">▶ Play</button><label for="angle">Rotation</label><input id="angle" aria-label="Rotation in degrees" type="range" min="${near?75:-720}" max="${near?105:720}" step="${near?0.1:1}" value="${near?80:35}"><output id="angleout" class="angle"></output></div>
+      <div class="presets" aria-label="Set a rotation">${(near?[80,89,89.9,90,90.1,91,100]:[-450,-270,-150,-90,0,30,90,120,180,270,360,450,720]).map(v=>`<button type="button" data-angle="${v}">${v}°</button>`).join('')}</div>
+      <div class="readouts"><div class="cos">cos x<br><output id="cosval"></output></div><div class="sin">sin x<br><output id="sinval"></output></div><div class="tan">tan x<br><output id="tanval"></output></div></div>
+      <p class="hint">${near?'Use the buttons to examine both sides of 90°. The green arrow indicates that T is outside the visible region.':'Move the slider or play the rotation. The arc shows at most one turn; the slider gives the total rotation. The dashed line through O and P meets the tangent line at T, when they intersect. The green arrow indicates that T is outside the visible region.'} Numerical values are approximate.</p>
+      </div>`;
+      const $=id=>root.getElementById(id), slider=$('angle'), play=$('play');
+      const OX=245, OY=172, R=66, TX=311;
+      const clean=v=>Math.abs(v)<1e-12?0:Math.abs(v-1)<1e-12?1:Math.abs(v+1)<1e-12?-1:v;
+      const fmt=v=>String(Number(v.toFixed(6)));
+      const attrs=(el,obj)=>Object.entries(obj).forEach(([k,v])=>el.setAttribute(k,v));
+      const visible=(id,on)=>$(id).style.display=on?'':'none';
+      const polar=(deg,r)=>[OX+r*Math.cos(deg*Math.PI/180),OY-r*Math.sin(deg*Math.PI/180)];
+      const draw=()=>{
+        const x=Number(slider.value), rad=x*Math.PI/180, c=clean(Math.cos(rad)), s=clean(Math.sin(rad));
+        const px=OX+R*c, py=OY-R*s;
+        $('angleout').textContent=fmt(x)+'°';
+        $('cosval').textContent=fmt(c); $('sinval').textContent=fmt(s);
+        $('tanval').textContent=c===0?'undefined':fmt(s/c);
+        attrs($('radius'),{x2:px,y2:py}); attrs($('cosline'),{x2:px});
+        attrs($('sinline'),{x1:px,x2:px,y2:py});
+        attrs($('p'),{cx:px,cy:py});
+        attrs($('plabel'),{x:px+(c<0?-16:9),y:py+(s<0?16:-8)});
+        // The line, not merely the ray OP, is needed in quadrants II and III.
+        attrs($('extension'),{x1:OX-800*c,y1:OY+800*s,x2:OX+800*c,y2:OY-800*s});
+        let a=x%360; if(a===0&&x!==0) a=Math.sign(x)*359.999;
+        const arcEnd=polar(a,25), arcMid=polar(a/2,36);
+        $('arc').setAttribute('d',`M ${OX+25} ${OY} A 25 25 0 ${Math.abs(a)>180?1:0} ${a<0?1:0} ${arcEnd[0]} ${arcEnd[1]}`);
+        attrs($('arclabel'),{x:arcMid[0],y:arcMid[1]}); visible('arc',a!==0);visible('arclabel',a!==0&&Math.abs(x)<=360);
+        if(c===0){['tanline','t','tlabel','offarrow'].forEach(id=>visible(id,false));}
+        else{
+          const ty=OY-R*s/c, clipped=Math.max(20,Math.min(324,ty)), out=ty<20||ty>324;
+          visible('tanline',true);attrs($('tanline'),{y2:clipped});
+          visible('t',!out);attrs($('t'),{cy:clipped});
+          visible('tlabel',true);attrs($('tlabel'),{x:TX+9,y:out?(ty<20?43:318):clipped+(ty>OY?16:-7)});
+          $('tlabel').textContent=out?'T off scale':'T';
+          visible('offarrow',out);$('offarrow').setAttribute('d',ty<20?`M${TX} 12l-7 13h14Z`:`M${TX} 332l-7 -13h14Z`);
+        }
+      };
+      let running=false, frame=0, last=0, continuous=Number(slider.value);
+      const stop=()=>{running=false;cancelAnimationFrame(frame);play.textContent='▶ Play';play.setAttribute('aria-label','Play rotation');};
+      const tick=t=>{
+        if(!running||!this.isConnected){stop();return;}
+        if(last) continuous+=(t-last)/1000*(near?5:40);last=t;
+        if(continuous>Number(slider.max)) continuous=Number(slider.min)+(continuous-Number(slider.max));
+        const step=Number(slider.step);slider.value=String(Math.round(continuous/step)*step);draw();frame=requestAnimationFrame(tick);
+      };
+      play.addEventListener('click',()=>{if(running){stop();return;}running=true;continuous=Number(slider.value);last=0;play.textContent='❚❚ Pause';play.setAttribute('aria-label','Pause rotation');frame=requestAnimationFrame(tick);});
+      slider.addEventListener('input',()=>{stop();draw();});
+      root.querySelectorAll('[data-angle]').forEach(btn=>btn.addEventListener('click',()=>{stop();slider.value=btn.dataset.angle;draw();}));
+      draw();
+    }
+  }
+  customElements.define('hw-unit-circle',HWUnitCircle);
+  /* Only when the shared renderer cannot load (for example, a local file preview).
+     No grading, submission, or roster functionality is attempted in preview mode. */
+  window.hwCoreUnavailable=false;
+  document.addEventListener('DOMContentLoaded',()=>{
+    if(!window.hwCoreUnavailable)return;
+    const host=document.getElementById('hw-root'), data=window.homeworkData;
+    host.classList.add('local-preview');host.replaceChildren();
+    const heading=document.createElement('h1');heading.textContent=data.title;host.append(heading);
+    const note=document.createElement('p');note.className='preview-note';note.textContent='Local preview — the school homework system is not connected. Submission is disabled.';host.append(note);
+    data.questions.forEach((q,i)=>{
+      const section=document.createElement('section');section.className='preview-question';
+      const h=document.createElement('h2');h.textContent=String(i+1)+'.';section.append(h);
+      const stem=document.createElement('div');stem.innerHTML=q.stem;section.append(stem);
+      if(q.media){const media=document.createElement('div');media.innerHTML=q.media;section.append(media);}
+      q.choices.forEach((choice,j)=>{const label=document.createElement('label');label.className='preview-choice';const input=document.createElement('input');input.type='radio';input.name='q'+i;input.value='ABCDEF'[j];label.append(input,document.createTextNode('ABCDEF'[j]+'. '));const content=document.createElement('span');content.innerHTML=choice;label.append(content);section.append(label);});host.append(section);
+    });
+    if(window.MathJax?.typesetPromise)window.MathJax.typesetPromise([host]).catch(()=>{});
+  });
+  </script>
+  <link rel="stylesheet" href="/math-homework/assets/core-rich.css" />
+  <script defer src="/math-homework/assets/core-rich.js" onerror="window.hwCoreUnavailable=true"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    .local-preview{max-width:850px;margin:20px auto;padding:0 16px;font:16px/1.55 system-ui,sans-serif;color:#1e293b}
+    .local-preview h1{font-size:1.65rem;line-height:1.3}.local-preview h2{font-size:1.1rem;margin:0}
+    .preview-note{background:#f1f5f9;padding:12px;border-radius:6px}.preview-question{border-top:1px solid #cbd5e1;padding:18px 0}
+    .preview-choice{display:flex;align-items:baseline;gap:8px;padding:6px 0}.preview-choice input{flex:none}
+    .local-preview figure{margin:12px 0}.local-preview figcaption{text-align:center;color:#475569;font-size:.9em}
+    hw-unit-circle{display:block;width:100%;max-width:660px;margin:0 auto}
+  </style>
+</head>
+<body>
+  <div id="hw-root">Loading…</div>
+</body>
+</html>
