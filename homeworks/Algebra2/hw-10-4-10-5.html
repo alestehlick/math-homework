@@ -9,17 +9,19 @@
      Homework 10-4 to 10-5 — Trigonometric Functions and Radian Measure
      SOURCE REFERENCES: Teacher's description of the lessons; no numbered source sets supplied.
      All questions are model-authored:
-     Q1–4 geometric definitions, signs, axis values, tangent construction and behavior;
-     Q5–9 exact values and mixed calculation;
+     Q1–3 geometric definitions, signs, axis values and tangent behavior;
+     Q4–8 exact values and mixed calculation;
+     Q9 tangent construction from an arbitrary point, bridging computation and generalization;
      Q10–12 reflections, half-turn and successive reductions;
      Q13–15 complete revolutions and reverse reasoning;
      Q16–20 radian measure, conversions, arc lengths and exact values;
      Q21 final synthesis: tangent construction, sign and all rotations in a radian interval.
      Revision: original Q9 replaced by Q10 (reflection); original Q12 and Q16 reworked;
      original Q2–4 and Q13–14 reordered; Q21 added as a culminating challenge.
+     Latest revision: moved former Q3 to Q9, after exact-value practice; reordered answer key.
      All stems use MathJax-safe inequality commands instead of literal HTML less-than signs.
      IMAGE FILES: None. No static figures or external image files required.
-     Q1 and Q4 contain model-authored live SVG/JavaScript constructions rather than static figures.
+     Q1 and Q3 contain model-authored live SVG/JavaScript constructions rather than static figures.
      Static-image naming rule if later needed: user figures use source exercise number;
      generated PNGs use chapter-section-final-question number, alongside the HTML.
      File uses first section number 10-4 to preserve hw_x_y.html naming convention.
@@ -29,7 +31,7 @@
     id: "Homework 10-4 to 10-5",
     title: "Homework 10-4 to 10-5 — Trigonometric Functions and Radian Measure",
     graphics: String.raw``,
-    answerKey: ["C", "D", "E", "A", "B", "F", "A", "D", "E", "D", "B", "F", "B", "D", "C", "E", "A", "D", "B", "E", "A"],
+    answerKey: ["C", "D", "A", "B", "F", "A", "D", "E", "E", "D", "B", "F", "B", "D", "C", "E", "A", "D", "B", "E", "A"],
     questions: [
       /* Q1 */
       {
@@ -60,19 +62,6 @@
       },
       /* Q3 */
       {
-        stem: String.raw`<p>A point \(P=\left(-\frac35,\frac45\right)\) lies on the unit circle. The line through the origin and \(P\) meets the vertical tangent line at \((1,0)\) at a point \(T\). Find the coordinates of \(T\).</p>`,
-        choiceWrap: false,
-        choices: [
-          String.raw`\(\left(1,\; \frac45\right)\)`,
-          String.raw`\(\left(1,\; -\frac34\right)\)`,
-          String.raw`\(\left(1,\; \frac43\right)\)`,
-          String.raw`\(\left(1,\; -\frac45\right)\)`,
-          String.raw`\(\left(1,\; -\frac43\right)\)`,
-          String.raw`\(\left(1,\; \frac34\right)\)`
-        ]
-      },
-      /* Q4 */
-      {
         stem: String.raw`<p>In Figure 2, move \(x\) towards \(90^\circ\) first from smaller values and then from larger values. What happens to \(\tan x\)?</p>`,
         media: String.raw`<figure><hw-unit-circle mode="near"></hw-unit-circle><figcaption>Figure 2. The tangent near 90°.</figcaption></figure>`,
         choiceWrap: false,
@@ -85,7 +74,7 @@
           String.raw`It is positive with arbitrarily large magnitude on the first side and negative with arbitrarily large magnitude on the second. It equals \(0\) at \(90^\circ\).`
         ]
       },
-      /* Q5 */
+      /* Q4 */
       {
         stem: String.raw`<p>Find the ordered triple \(\bigl(\sin 120^\circ,\;\cos 120^\circ,\;\tan 120^\circ\bigr)\). Give exact values.</p>`,
         choiceWrap: false,
@@ -98,7 +87,7 @@
           String.raw`\(\left(-\frac12,\; \frac{\sqrt3}{2},\; -\frac{\sqrt3}{3}\right)\)`
         ]
       },
-      /* Q6 */
+      /* Q5 */
       {
         stem: String.raw`<p>Find the ordered triple \(\bigl(\sin 225^\circ,\;\cos 225^\circ,\;\tan 225^\circ\bigr)\). Give exact values.</p>`,
         choiceWrap: false,
@@ -111,7 +100,7 @@
           String.raw`\(\left(-\frac{\sqrt2}{2},\; -\frac{\sqrt2}{2},\; 1\right)\)`
         ]
       },
-      /* Q7 */
+      /* Q6 */
       {
         stem: String.raw`<p>Find the ordered triple \(\bigl(\sin 330^\circ,\;\cos 330^\circ,\;\tan 330^\circ\bigr)\). Give exact values.</p>`,
         choiceWrap: false,
@@ -124,7 +113,7 @@
           String.raw`\(\left(-\frac12,\; -\frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`
         ]
       },
-      /* Q8 */
+      /* Q7 */
       {
         stem: String.raw`<p>Find the ordered triple \(\bigl(\sin (-150^\circ),\;\cos (-150^\circ),\;\tan (-150^\circ)\bigr)\). Give exact values.</p>`,
         choiceWrap: false,
@@ -137,7 +126,7 @@
           String.raw`\(\left(\frac12,\; \frac{\sqrt3}{2},\; \frac{\sqrt3}{3}\right)\)`
         ]
       },
-      /* Q9 */
+      /* Q8 */
       {
         stem: String.raw`<p>Compute the exact value of \(\sin 300^\circ-\cos 240^\circ+\tan 135^\circ\).</p>`,
         choiceWrap: false,
@@ -148,6 +137,19 @@
           String.raw`\(\frac{3-\sqrt3}{2}\)`,
           String.raw`\(-\frac{\sqrt3+1}{2}\)`,
           String.raw`\(\frac{\sqrt3+1}{2}\)`
+        ]
+      },
+      /* Q9 */
+      {
+        stem: String.raw`<p>A point \(P=\left(-\frac35,\frac45\right)\) lies on the unit circle. The line through the origin and \(P\) meets the vertical tangent line at \((1,0)\) at a point \(T\). Find the coordinates of \(T\).</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\left(1,\; \frac45\right)\)`,
+          String.raw`\(\left(1,\; -\frac34\right)\)`,
+          String.raw`\(\left(1,\; \frac43\right)\)`,
+          String.raw`\(\left(1,\; -\frac45\right)\)`,
+          String.raw`\(\left(1,\; -\frac43\right)\)`,
+          String.raw`\(\left(1,\; \frac34\right)\)`
         ]
       },
       /* Q10 */
