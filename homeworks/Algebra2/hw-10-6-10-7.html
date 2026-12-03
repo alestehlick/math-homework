@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Homework 10-6 to 10-7 (Algebra 2)</title>
+<script>
+/* =========================
+   Homework 10-6 to 10-7 — Graphs of Trigonometric Functions
+   SOURCE REFERENCES: Teacher's lesson description and approved design discussion.
+   No numbered Type A/B/C or Portuguese sets supplied. All 23 items are model-authored.
+   Q1–6: variation, domain, range, zeros and tangent discontinuities.
+   Q7–10: periodicity, geometric explanation and comparison of sine/cosine.
+   Q11–16: transformations, graph recognition, reversal and sufficiency.
+   Q17–21: sound and light; Q22–23: reconstruction and necessity of an assumption.
+   IMAGE FILES: no user-supplied images. Model-generated: 10-6-14.png (LaTeX/TikZ).
+   Naming: chapter-section-final-question number for generated PNGs; source exercise number
+   for user-supplied PNGs. PNG goes in the same folder as this HTML.
+   Four live SVG/JavaScript constructions, not static figures: Q1, Q11, Q17, Q20.
+   Audio generated locally, on demand; no external audio assets.
+   Section 10-6 assumed as the next section after 10-4 to 10-5.
+   ========================= */
+window.homeworkData = {
+    classId: "Algebra2",
+    id: "Homework 10-6 to 10-7",
+    title: "Homework 10-6 to 10-7 — Graphs of Trigonometric Functions",
+    graphics: String.raw``,
+    answerKey: ["C", "A", "D", "B", "F", "E", "B", "A", "C", "D", "F", "A", "E", "B", "C", "D", "F", "B", "E", "A", "D", "C", "F"],
+    questions: [
+      /* Q1 */
+      {
+        stem: String.raw`<p>In Figure 1, follow the rotation from \(x=\frac{\pi}{2}\) to \(x=\pi\). How do \(\sin x\) and \(\cos x\) vary, respectively?</p>`,
+        media: String.raw`<figure><hw-trig-trace></hw-trig-trace><figcaption>Figure 1. The unit circle and its corresponding graphs. Use radians throughout.</figcaption></figure>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`From \(0\) to \(0\); from \(1\) to \(-1\).`,
+          String.raw`From \(1\) to \(0\); from \(0\) to \(1\).`,
+          String.raw`From \(1\) to \(0\); from \(0\) to \(-1\).`,
+          String.raw`From \(0\) to \(-1\); from \(1\) to \(0\).`,
+          String.raw`From \(0\) to \(1\); from \(-1\) to \(0\).`,
+          String.raw`From \(1\) to \(-1\); from \(0\) to \(0\).`
+        ]
+      },
+      /* Q2 */
+      {
+        stem: String.raw`<p>On the interval \(0\le x\le 2\pi\), at which values of \(x\) are sine and cosine zero, respectively?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(0,\pi,2\pi\); \(\frac\pi2,\frac{3\pi}2\)`,
+          String.raw`\(0,2\pi\); \(\frac\pi2,\frac{3\pi}2\)`,
+          String.raw`\(0,\pi,2\pi\); \(\pi,2\pi\)`,
+          String.raw`\(\frac\pi2,\pi,\frac{3\pi}2\); \(0,2\pi\)`,
+          String.raw`\(0,\pi\); \(\frac\pi2,\frac{3\pi}2\)`,
+          String.raw`\(\frac\pi2,\frac{3\pi}2\); \(0,\pi,2\pi\)`
+        ]
+      },
+      /* Q3 */
+      {
+        stem: String.raw`<p>Select tangent in Figure 1. Consider values of \(x\) just below and just above \(-\frac\pi2\). What happens to \(\tan x\) on the two sides, and what is its value at \(-\frac\pi2\)?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`Negative and unbounded in magnitude; positive and unbounded; undefined.`,
+          String.raw`Positive and unbounded; negative and unbounded in magnitude; zero.`,
+          String.raw`Positive and unbounded on both sides; undefined.`,
+          String.raw`Positive and unbounded; negative and unbounded in magnitude; undefined.`,
+          String.raw`Negative and unbounded in magnitude on both sides; undefined.`,
+          String.raw`Approaches \(1\) and \(-1\), respectively; undefined.`
+        ]
+      },
+      /* Q4 */
+      {
+        stem: String.raw`<p>What are the domain and range of each of the functions \(y=\sin x\) and \(y=\cos x\)?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\([-1,1]\); \(\mathbb R\)`,
+          String.raw`\(\mathbb R\); \([-1,1]\)`,
+          String.raw`\(\mathbb R\); \([0,1]\)`,
+          String.raw`\([0,\infty)\); \([-1,1]\)`,
+          String.raw`\(\mathbb R\); \((-1,1)\)`,
+          String.raw`\([0,2\pi]\); \([-1,1]\)`
+        ]
+      },
+      /* Q5 */
+      {
+        stem: String.raw`<p>Let \(k\) denote any integer. Determine the domain and range of \(y=\tan x\).</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`All real numbers except \(\frac\pi2+2k\pi\); \(\mathbb R\).`,
+          String.raw`All real numbers except \(k\pi\); \(\mathbb R\).`,
+          String.raw`\((-\frac\pi2,\frac\pi2)\); \(\mathbb R\).`,
+          String.raw`\(\mathbb R\); all real numbers except zero.`,
+          String.raw`All real numbers except \(\frac\pi2+k\pi\); \((-1,1)\).`,
+          String.raw`All real numbers except \(\frac\pi2+k\pi\); \(\mathbb R\).`
+        ]
+      },
+      /* Q6 */
+      {
+        stem: String.raw`<p>On the closed interval \([-\pi,2\pi]\), how many zeros does \(\tan x\) have, and at how many points is it undefined?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(3;\ 4\)`,
+          String.raw`\(4;\ 2\)`,
+          String.raw`\(4;\ 4\)`,
+          String.raw`\(2;\ 3\)`,
+          String.raw`\(4;\ 3\)`,
+          String.raw`\(3;\ 3\)`
+        ]
+      },
+      /* Q7 */
+      {
+        stem: String.raw`<p>A student argues that \(\pi\) is a period of sine because \(\sin 0=\sin\pi\). Which observation disproves the conclusion?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\sin\frac\pi2=\sin\frac{5\pi}2\)`,
+          String.raw`\(\sin\frac\pi2\ne\sin\frac{3\pi}2\)`,
+          String.raw`\(\sin\pi=\sin 2\pi\)`,
+          String.raw`\(\sin\frac\pi2\ne\sin\pi\)`,
+          String.raw`\(\sin 0=\sin 2\pi\)`,
+          String.raw`\(\sin 0\ne\sin\frac\pi2\)`
+        ]
+      },
+      /* Q8 */
+      {
+        stem: String.raw`<p>Why is the least positive period of tangent \(\pi\), whereas that of sine and cosine is \(2\pi\)?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`A half-turn reverses both coordinates, but leaves the line through the origin and the rotating point unchanged. A full turn restores both coordinates.`,
+          String.raw`A half-turn restores the vertical coordinate but reverses the horizontal coordinate.`,
+          String.raw`Tangent repeats after every quarter-turn, while the coordinates repeat after a half-turn.`,
+          String.raw`A half-turn restores both coordinates, but a full turn is needed to restore their ratio.`,
+          String.raw`A half-turn restores the horizontal coordinate but reverses the vertical coordinate.`,
+          String.raw`A half-turn reverses the tangent value but leaves both coordinates unchanged.`
+        ]
+      },
+      /* Q9 */
+      {
+        stem: String.raw`<p>Which set contains exactly the numbers among \(\pi,2\pi,3\pi,4\pi,6\pi\) that are periods of all three functions \(\sin x,\cos x,\tan x\)?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(\{\pi,3\pi\}\)`,
+          String.raw`\(\{\pi,2\pi,3\pi,4\pi,6\pi\}\)`,
+          String.raw`\(\{2\pi,4\pi,6\pi\}\)`,
+          String.raw`\(\{2\pi,4\pi\}\)`,
+          String.raw`\(\{4\pi,6\pi\}\)`,
+          String.raw`\(\{2\pi\}\)`
+        ]
+      },
+      /* Q10 */
+      {
+        stem: String.raw`<p>The graph of \(y=\sin x\) can be translated horizontally to coincide with the graph of \(y=\cos x\). Which is the smallest such translation in distance?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`Right by \(\frac{3\pi}2\).`,
+          String.raw`Left by \(\frac{3\pi}2\).`,
+          String.raw`Right by \(\pi\).`,
+          String.raw`Left by \(\frac\pi2\).`,
+          String.raw`Left by \(\pi\).`,
+          String.raw`Right by \(\frac\pi2\).`
+        ]
+      },
+      /* Q11 */
+      {
+        stem: String.raw`<p>Predict the ranges and least positive periods of \(y=2\sin x\) and \(y=\sin(2x)\), respectively. Then check your prediction in Figure 2.</p>`,
+        media: String.raw`<figure><hw-trig-transform></hw-trig-transform><figcaption>Figure 2. The effects of amplitude and the argument multiplier. The dashed curve is the original function.</figcaption></figure>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\([-2,2],\pi\); \([-1,1],2\pi\)`,
+          String.raw`\([-1,1],\pi\); \([-2,2],2\pi\)`,
+          String.raw`\([-1,1],2\pi\); \([-2,2],\pi\)`,
+          String.raw`\([-2,2],\pi\); \([-2,2],\pi\)`,
+          String.raw`\([-2,2],2\pi\); \([-1,1],4\pi\)`,
+          String.raw`\([-2,2],2\pi\); \([-1,1],\pi\)`
+        ]
+      },
+      /* Q12 */
+      {
+        stem: String.raw`<p>Compared with the graph of \(y=\cos x\), how is the graph of \(y=\frac12\cos\left(\frac x2\right)\) transformed?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`Its vertical distances from the horizontal axis are halved; its horizontal distances from the vertical axis are doubled.`,
+          String.raw`Its vertical distances are doubled; its horizontal distances are halved.`,
+          String.raw`Both vertical and horizontal distances are halved.`,
+          String.raw`Both vertical and horizontal distances are doubled.`,
+          String.raw`Its vertical distances are unchanged; its horizontal distances are doubled.`,
+          String.raw`Its vertical distances are halved; its horizontal distances are unchanged.`
+        ]
+      },
+      /* Q13 */
+      {
+        stem: String.raw`<p>Find the range and least positive period of \(y=3\cos\left(\frac32x\right)\).</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\([-\frac32,\frac32]\); \(\frac{2\pi}{3}\)`,
+          String.raw`\([-3,3]\); \(3\pi\)`,
+          String.raw`\([-\frac32,\frac32]\); \(\frac{4\pi}{3}\)`,
+          String.raw`\([-3,3]\); \(\frac{3\pi}{2}\)`,
+          String.raw`\([-3,3]\); \(\frac{4\pi}{3}\)`,
+          String.raw`\([-3,3]\); \(\frac{2\pi}{3}\)`
+        ]
+      },
+      /* Q14 */
+      {
+        stem: String.raw`<p>Which equation represents the graph in Figure 3?</p>`,
+        media: String.raw`<figure><img src="10-6-14.png" alt="Graph: maximum 3 at x=0 and x=4π, minimum −3 at x=±2π, zeros at x=−π, π, 3π." style="width:100%;max-width:650px;height:auto"/><figcaption>Figure 3.</figcaption></figure>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(y=2\cos\left(\frac x3\right)\)`,
+          String.raw`\(y=3\cos\left(\frac x2\right)\)`,
+          String.raw`\(y=3\cos x\)`,
+          String.raw`\(y=3\sin\left(\frac x2\right)\)`,
+          String.raw`\(y=3\cos\left(\frac x4\right)\)`,
+          String.raw`\(y=3\cos(2x)\)`
+        ]
+      },
+      /* Q15 */
+      {
+        stem: String.raw`<p>A function has the form \(y=A\sin(\omega x)\), with \(A,\omega&gt;0\). Its range is \([-4,4]\) and its least positive period is \(\frac\pi3\). Find its equation.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(y=8\sin(6x)\)`,
+          String.raw`\(y=2\sin(6x)\)`,
+          String.raw`\(y=4\sin(6x)\)`,
+          String.raw`\(y=4\sin(3x)\)`,
+          String.raw`\(y=4\sin(\frac x6)\)`,
+          String.raw`\(y=4\sin(\frac x3)\)`
+        ]
+      },
+      /* Q16 */
+      {
+        stem: String.raw`<p>Let \(f(x)=A\sin(\omega x)\) and \(g(x)=B\cos(\nu x)\), where all four parameters are positive. The functions have the same range and the same least positive period. What must be true?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(A=B\) and \(\omega=\nu\), and the graphs are identical.`,
+          String.raw`\(A=B\) and \(\omega=2\nu\).`,
+          String.raw`\(A=2B\) and \(\omega=\nu\).`,
+          String.raw`\(A=B\) and \(\omega=\nu\), but the graphs are different.`,
+          String.raw`\(A=B\), but \(\omega\) and \(\nu\) need not be equal.`,
+          String.raw`\(\omega=\nu\), but \(A\) and \(B\) need not be equal.`
+        ]
+      },
+      /* Q17 */
+      {
+        stem: String.raw`<p>Figure 4 contains four pure tones and four graphs of pressure variation. Match tones A, B, C and D to the graphs, in that order. Listen at a comfortable volume, or use the measurements provided in the figure.</p>`,
+        media: String.raw`<figure><hw-tone-lab></hw-tone-lab><figcaption>Figure 4. Four pure tones. All four graphs use the same axes and time scale.</figcaption></figure>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`I, III, II, IV`,
+          String.raw`II, IV, I, III`,
+          String.raw`III, II, IV, I`,
+          String.raw`IV, I, III, II`,
+          String.raw`I, II, III, IV`,
+          String.raw`III, I, IV, II`
+        ]
+      },
+      /* Q18 */
+      {
+        stem: String.raw`<p>The pressure variations of two pure tones are modeled by \(p_1(t)=0.2\sin(880\pi t)\) and \(p_2(t)=0.4\sin(880\pi t)\), with \(t\) in seconds. Compare the second tone with the first, assuming the same listening conditions.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`Twice the frequency and twice the pressure amplitude; higher pitch and generally louder.`,
+          String.raw`The same frequency and twice the pressure amplitude; same pitch and generally louder.`,
+          String.raw`Twice the frequency and the same pressure amplitude; higher pitch.`,
+          String.raw`Twice the frequency and half the pressure amplitude; higher pitch and generally quieter.`,
+          String.raw`The same frequency and half the pressure amplitude; same pitch and generally quieter.`,
+          String.raw`Half the frequency and twice the pressure amplitude; lower pitch and generally louder.`
+        ]
+      },
+      /* Q19 */
+      {
+        stem: String.raw`<p>Frequency is the number of complete oscillations per second, measured in hertz (Hz). Thus \(f=1/T\), where \(T\) is the period in seconds. A pure tone has frequency 330 Hz and pressure amplitude \(0.15\). Which function of time in seconds models this tone in sine form, starting at zero and increasing?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(p(t)=0.15\sin(330\pi t)\)`,
+          String.raw`\(p(t)=0.15\sin(330t)\)`,
+          String.raw`\(p(t)=0.30\sin(660\pi t)\)`,
+          String.raw`\(p(t)=0.15\cos(660\pi t)\)`,
+          String.raw`\(p(t)=0.15\sin(660\pi t)\)`,
+          String.raw`\(p(t)=0.15\sin(\frac{2\pi}{330}t)\)`
+        ]
+      },
+      /* Q20 */
+      {
+        stem: String.raw`<p>For monochromatic light, the frequency determines the spectral color. Under fixed conditions, the intensity is proportional to the square of the electric-field amplitude. In Figure 5, keep the frequency fixed and double the amplitude from \(0.4\) to \(0.8\). What changes?</p>`,
+        media: String.raw`<figure><hw-light-lab></hw-light-lab><figcaption>Figure 5. An idealized model of monochromatic light. Display colors and brightness are approximations.</figcaption></figure>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`The intensity becomes four times as large; the spectral color is unchanged.`,
+          String.raw`The intensity is unchanged; the frequency doubles.`,
+          String.raw`The intensity is halved; the spectral color is unchanged.`,
+          String.raw`The intensity doubles; the frequency doubles.`,
+          String.raw`The intensity doubles; the spectral color is unchanged.`,
+          String.raw`The intensity becomes four times as large; the frequency doubles.`
+        ]
+      },
+      /* Q21 */
+      {
+        stem: String.raw`<p>Red light of frequency \(450\) THz and blue light of frequency \(650\) THz have equal electric-field amplitudes in the same medium. (One THz is \(10^{12}\) Hz.) Which comparison is correct in the idealized model of Question 20?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`Blue light has the shorter period and the greater intensity.`,
+          String.raw`The periods are equal; blue light has the greater intensity.`,
+          String.raw`Blue light has the shorter period and the smaller intensity.`,
+          String.raw`Blue light has the shorter period; the two intensities are equal.`,
+          String.raw`Blue light has the longer period; the two intensities are equal.`,
+          String.raw`The periods are equal; red light has the greater intensity.`
+        ]
+      },
+      /* Q22 */
+      {
+        stem: String.raw`<p>The pressure variation of a pure tone is modeled by \(p(t)=A\sin(\omega t)\), where \(A,\omega&gt;0\) and \(t\) is measured in seconds. The graph reaches a maximum of \(0.4\) at \(t=0.001\) and reaches its next minimum at \(t=0.003\). Find the equation, the frequency in hertz, and the number of complete oscillations in \(0.1\) seconds.</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`\(p(t)=0.8\sin(500\pi t)\); 250 Hz; 25`,
+          String.raw`\(p(t)=0.4\sin(1000\pi t)\); 500 Hz; 50`,
+          String.raw`\(p(t)=0.4\sin(500\pi t)\); 250 Hz; 25`,
+          String.raw`\(p(t)=0.4\sin(250\pi t)\); 125 Hz; 12`,
+          String.raw`\(p(t)=0.4\sin(2000\pi t)\); 1000 Hz; 100`,
+          String.raw`\(p(t)=0.4\sin(500\pi t)\); 500 Hz; 50`
+        ]
+      },
+      /* Q23 */
+      {
+        stem: String.raw`<p>In Question 22, suppose instead that the graph reaches a maximum of \(0.4\) at \(t=0.001\) and a minimum at \(t=0.003\), without specifying that it is the <em>next</em> minimum. Which pair of distinct frequencies is possible under these weaker conditions?</p>`,
+        choiceWrap: false,
+        choices: [
+          String.raw`250 Hz and 750 Hz`,
+          String.raw`500 Hz and 1000 Hz`,
+          String.raw`750 Hz and 1250 Hz`,
+          String.raw`250 Hz and 500 Hz`,
+          String.raw`1250 Hz and 1750 Hz`,
+          String.raw`250 Hz and 1250 Hz`
+        ]
+      }
+    ]
+};
+</script>
+<script>
+(() => {
+'use strict';
+const PI=Math.PI, TAU=2*PI, S='#9b302d', C='#31577e', T='#286044', ink='#242424';
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const num=(x,d=3)=>String(Number(x.toFixed(d)));
+const clean=x=>Math.abs(x)<1e-10?0:x;
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const fmtPi=n=>{ if(n===0)return '0';const m=Math.abs(n),sign=n<0?'−':'';if(Number.isInteger(m))return sign+(m===1?'':m)+'π';if(Number.isInteger(m*2))return sign+(m*2===1?'':m*2)+'π/2';return sign+num(m)+'π';};
+const css=`:host{display:block;color:#222;font:15px/1.45 Georgia,'Times New Roman',serif;max-width:800px;margin:0 auto;contain:content}*{box-sizing:border-box}.panel{border:1px solid #bdbdbd;background:#fff;padding:12px}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px 10px;margin:9px 0}.controls label{white-space:nowrap}button,select{font:inherit;color:#222;border:1px solid #999;border-radius:0;background:#f6f5f2;padding:4px 10px;cursor:pointer;min-height:32px}button:hover,select:hover{background:#eae8e3}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #31577e;outline-offset:2px}button[aria-pressed=true]{background:#e6e3dc;border-color:#555}input[type=range]{accent-color:#555;flex:1;min-width:100px}input[type=number]{font:inherit;max-width:90px;padding:3px;border:1px solid #aaa;border-radius:0}output{font-variant-numeric:tabular-nums}.value{min-width:70px;text-align:right}.note{font-size:13px;color:#4d4d4d;margin:8px 0 0}.readout{border-top:1px solid #ddd;padding:7px 0 0;display:flex;flex-wrap:wrap;gap:4px 20px}.readout span{white-space:nowrap}svg{display:block;width:100%;height:auto;overflow:hidden;font-family:Georgia,'Times New Roman',serif}svg text{fill:#333}.wave-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.tone-button{min-width:72px}.measure{border-collapse:collapse;margin-top:8px;width:100%;text-align:center}.measure td,.measure th{border:1px solid #ccc;padding:4px;font-weight:normal}.measure th{background:#f4f3ef}.swatch{height:58px;border:1px solid #777;margin-top:8px}.caption{font-size:13px;text-align:center;color:#555}.status{min-height:1.4em;color:#555;font-size:13px}@media(max-width:500px){.panel{padding:7px}.controls{gap:5px}.wave-grid{grid-template-columns:1fr}.readout{gap:3px 12px}button,select{font-size:14px;padding:4px 7px}}`;
+function init(el,body){if(el.shadowRoot)return null;let r=el.attachShadow({mode:'open'});r.innerHTML='<style>'+css+'</style><div class="panel">'+body+'</div>';return r;}
+const line=(x1,y1,x2,y2,color='#bbb',w=1,extra='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${w}" ${extra}/>`;
+const text=(x,y,s,extra='')=>`<text x="${x}" y="${y}" font-size="12" ${extra}>${esc(s)}</text>`;
+const dot=(x,y,c,r=3.8)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+function path(f,a,b,gx,gy,ymax=Infinity,n=900){if(b<=a)return '';let d='',last=null;for(let i=0;i<=n;i++){const x=a+(b-a)*i/n,v=f(x);if(!Number.isFinite(v)||Math.abs(v)>ymax){last=null;continue;}const join=last!==null&&Math.abs(v-last)<(Number.isFinite(ymax)?ymax:Infinity);d+=(join?'L':'M')+gx(x).toFixed(2)+' '+gy(v).toFixed(2);last=v;}return d;}
+function curve(d,c,extra=''){return `<path d="${d}" stroke="${c}" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;}
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const exactPi=(n,d)=>{if(!n)return '0';const g=gcd(Math.abs(n),d);n/=g;d/=g;return (n<0?'−':'')+(Math.abs(n)===1?'':Math.abs(n))+'π'+(d===1?'':'/'+d);};
+const fn=(k,x)=>k==='sin'?Math.sin(x):k==='cos'?Math.cos(x):Math.abs(Math.cos(x))<1e-10?NaN:Math.tan(x);
+class TrigTrace extends HTMLElement{
+ connectedCallback(){
+  const r=init(this,`<div class="controls"><label for="which">Function</label><select id="which"><option value="both">Sine and cosine</option><option value="sin">Sine</option><option value="cos">Cosine</option><option value="tan">Tangent</option></select><button id="back" type="button" aria-label="Subtract one revolution">−2π</button><button id="next" type="button" aria-label="Add one revolution">+2π</button><button id="reset" type="button">Reset</button></div>
+  <svg id="chart" viewBox="0 0 760 280" role="img" aria-label="A rotating point on a unit circle and the graph of the selected trigonometric function"></svg>
+  <div class="controls"><button id="play" type="button">Play</button><label for="dir">Direction</label><select id="dir"><option value="1">Positive</option><option value="-1">Negative</option></select><label for="rot">Rotation</label><input id="rot" type="range" min="-360" max="360" step="1" value="0"/><output id="xval" class="value"></output></div>
+  <div class="controls" aria-label="Set a rotation relative to the origin"><button type="button" data-x="-180">−π</button><button type="button" data-x="-91">−91π/180</button><button type="button" data-x="-90">−π/2</button><button type="button" data-x="-89">−89π/180</button><button type="button" data-x="0">0</button><button type="button" data-x="90">π/2</button><button type="button" data-x="180">π</button><button type="button" data-x="360">2π</button></div>
+  <div class="readout" id="values" aria-live="off"></div><p class="note">The graph traces values from zero to the current argument. The viewing window follows further revolutions. For tangent, the dashed vertical lines mark excluded arguments; arrows indicate intersections outside the drawing. Readouts are approximate except at exact axis points.</p>`);
+  if(!r)return;const $=id=>r.getElementById(id), slider=$('rot'),svg=$('chart');let deg=0,center=0,running=false,frame=0,last=0,cont=0;
+  const stop=()=>{running=false;cancelAnimationFrame(frame);$('play').textContent='Play';}; this.stop=stop;
+  const seek=(d)=>{deg=Math.round(d);if(deg<center-360||deg>center+360)center=Math.round(deg/360)*360;slider.min=center-360;slider.max=center+360;slider.value=deg;draw();};
+  const draw=()=>{const x=deg*PI/180,k=$('which').value,ks=k==='both'?['sin','cos']:[k],c=clean(Math.cos(x)),s=clean(Math.sin(x));const ymin=k==='tan'?-3:-1.5,ymax=-ymin;const min=(center-360)*PI/180,max=(center+360)*PI/180;const X=a=>255+(a-min)/(max-min)*481,Y=v=>132-v*(104/ymax);const OX=105,OY=132,R=67,PX=OX+R*c,PY=OY-R*s,TX=OX+R;let h='<defs><clipPath id="graphclip"><rect x="255" y="28" width="481" height="208"/></clipPath><clipPath id="circleclip"><rect x="8" y="28" width="213" height="208"/></clipPath></defs>';
+   h+=text(105,18,'Unit circle','text-anchor="middle"')+text(495,18,k==='both'?'Sine and cosine':'Graph of '+k+' x','text-anchor="middle"');
+   h+=line(8,OY,221,OY,'#888')+line(OX,28,OX,236,'#888')+`<circle cx="${OX}" cy="${OY}" r="${R}" fill="none" stroke="#333" stroke-width="1.4"/>`+text(OX+5,OY+16,'O')+text(TX+4,OY+16,'1')+text(OX-R-4,OY+16,'−1','text-anchor="end"');
+   h+='<g clip-path="url(#circleclip)">'+line(OX,OY,PX,PY,ink,1.6);
+   if(k==='both'||k==='cos')h+=line(OX,OY,PX,OY,C,3)+line(PX,OY,PX,PY,'#999',1,'stroke-dasharray="3 3"');
+   if(k==='both'||k==='sin')h+=line(PX,OY,PX,PY,S,3)+line(PX,PY,OX,PY,'#999',1,'stroke-dasharray="3 3"');
+   if(k==='tan'){h+=line(TX,28,TX,236,T,1.4,'stroke-dasharray="4 4"')+line(OX-600*c,OY+600*s,OX+600*c,OY-600*s,'#666',1.3,'stroke-dasharray="5 4"');if(c!==0){const ty=OY-R*s/c,cy=clamp(ty,32,232);h+=line(TX,OY,TX,cy,T,3);if(ty===cy)h+=dot(TX,cy,T)+text(TX+6,cy-6,'T');else h+=`<path d="M${TX} ${cy} l-5 ${ty<cy?9:-9} h10 Z" fill="${T}"/>`;}}
+   h+=dot(PX,PY,ink)+text(PX+(c>=0?7:-7),PY+(s>=0?-8:15),'P',c<0?'text-anchor="end"':'')+'</g>';
+   for(let j=Math.ceil(2*min/PI);j<=Math.floor(2*max/PI);j++){const v=j*PI/2,g=X(v);h+=line(g,28,g,236,j===0?'#777':'#e5e5e5')+text(g,254,exactPi(j,2),'text-anchor="middle"');}
+   for(let j=Math.ceil(ymin);j<=ymax;j++){h+=line(255,Y(j),736,Y(j),j===0?'#777':'#e5e5e5')+text(248,Y(j)+4,j,'text-anchor="end"');}
+   h+=line(255,28,255,236,'#999');if(k==='tan'){for(let j=Math.ceil(min/PI-.5);j<=Math.floor(max/PI-.5);j++){const g=X((j+.5)*PI);h+=line(g,28,g,236,T,1,'stroke-dasharray="5 4" opacity=".7"');}}
+   h+='<g clip-path="url(#graphclip)">';const a=Math.max(min,Math.min(0,x)),b=Math.min(max,Math.max(0,x));for(const kind of ks){const color=kind==='sin'?S:kind==='cos'?C:T; if(kind==='tan'){for(let j=Math.floor(a/PI-.5);j<=Math.ceil(b/PI+.5);j++){const left=Math.max(a,(j-.5)*PI+1e-7),right=Math.min(b,(j+.5)*PI-1e-7);if(right>left)h+=curve(path(z=>fn(kind,z),left,right,X,Y,ymax,350),color);}}else h+=curve(path(z=>fn(kind,z),a,b,X,Y,ymax),color);const v=fn(kind,x);if(Number.isFinite(v)&&Math.abs(v)<=ymax){h+=line(X(x),Y(0),X(x),Y(v),color,1,'stroke-dasharray="3 3" opacity=".6"')+(ks.length===1?line(255,Y(v),X(x),Y(v),color,1,'stroke-dasharray="3 3" opacity=".5"'):'')+dot(X(x),Y(v),color);}}
+   h+='</g>'+text(738,269,'x (rad)','text-anchor="end"');svg.innerHTML=h;$('xval').textContent=exactPi(deg,180);$('values').innerHTML=`<span style="color:${S}">sin x = ${num(s,5)}</span><span style="color:${C}">cos x = ${num(c,5)}</span><span style="color:${T}">tan x = ${c===0?'undefined':num(s/c,5)}</span>`;
+  };
+  const tick=t=>{if(!running||!this.isConnected){stop();return;}if(last)cont+=(t-last)/1000*65*Number($('dir').value);last=t;seek(cont);frame=requestAnimationFrame(tick);};
+  $('play').onclick=()=>{if(running){stop();return;}running=true;cont=deg;last=0;$('play').textContent='Pause';frame=requestAnimationFrame(tick);};slider.oninput=()=>{stop();seek(Number(slider.value));};$('which').onchange=draw;$('back').onclick=()=>{stop();seek(deg-360);};$('next').onclick=()=>{stop();seek(deg+360);};$('reset').onclick=()=>{stop();center=0;seek(0);};r.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{stop();center=0;seek(Number(b.dataset.x));});seek(0);
+ }
+ disconnectedCallback(){this.stop?.();}
+}
+customElements.define('hw-trig-trace',TrigTrace);
+class TrigTransform extends HTMLElement{
+ connectedCallback(){const r=init(this,`<div class="controls"><label for="fn">Function</label><select id="fn"><option value="sin">Sine</option><option value="cos">Cosine</option></select><button id="reset" type="button">Reset</button></div><svg id="chart" viewBox="0 0 720 330" role="img" aria-label="Original and transformed trigonometric graphs on fixed axes"></svg><div class="controls"><label for="a">Amplitude A</label><input id="a" type="range" min="0.5" max="3" step="0.5" value="1"/><output id="av" class="value"></output></div><div class="controls"><label for="w">Argument multiplier ω</label><input id="w" type="range" min="0.5" max="4" step="0.5" value="1"/><output id="wv" class="value"></output></div><div class="readout" id="values"></div><p class="note">The axes remain fixed. The dashed curve is the original function. The two brackets mark one period of each graph.</p>`);if(!r)return;const $=id=>r.getElementById(id);const draw=()=>{const a=Number($('a').value),w=Number($('w').value),k=$('fn').value,X=x=>45+x/(4*PI)*655,Y=y=>140-35*y,base='#777',col=k==='sin'?S:C;let h='';for(let j=-3;j<=3;j++)h+=line(45,Y(j),700,Y(j),j===0?'#777':'#e5e5e5')+text(37,Y(j)+4,j,'text-anchor="end"');for(let j=0;j<=8;j++){const x=X(j*PI/2);h+=line(x,30,x,250,j===0?'#777':'#e5e5e5');if(j%2===0)h+=text(x,266,fmtPi(j/2),'text-anchor="middle"');}h+=line(45,Y(a),700,Y(a),col,1,'stroke-dasharray="3 4" opacity=".5"')+line(45,Y(-a),700,Y(-a),col,1,'stroke-dasharray="3 4" opacity=".5"');h+=curve(path(x=>fn(k,x),0,4*PI,X,Y),base,'stroke-dasharray="5 4"')+curve(path(x=>a*fn(k,w*x),0,4*PI,X,Y),col);h+=text(700,16,`y = ${a===1?'':a+' '}${k}(${w===1?'':w+' '}x)`,'text-anchor="end"');const bracket=(period,y,c,label)=>line(45,y,X(period),y,c,1.5)+line(45,y-4,45,y+4,c)+line(X(period),y-4,X(period),y+4,c)+text((45+X(period))/2,y-7,label,'text-anchor="middle"');h+=bracket(TAU,287,base,'Original: 2π')+bracket(TAU/w,323,col,'Transformed: '+exactPi(4,Math.round(2*w)));$('chart').innerHTML=h;$('av').textContent=num(a);$('wv').textContent=num(w);$('values').innerHTML=`<span>Range: [${-a}, ${a}]</span><span>Least positive period: ${esc(exactPi(4,Math.round(2*w)))}</span>`;};$('a').oninput=draw;$('w').oninput=draw;$('fn').onchange=draw;$('reset').onclick=()=>{$('a').value=1;$('w').value=1;$('fn').value='sin';draw();};draw();}
+}
+customElements.define('hw-trig-transform',TrigTransform);
+class ToneLab extends HTMLElement{
+ connectedCallback(){const r=init(this,`<div class="controls"><button type="button" class="tone-button" data-tone="A">Play A</button><button type="button" class="tone-button" data-tone="B">Play B</button><button type="button" class="tone-button" data-tone="C">Play C</button><button type="button" class="tone-button" data-tone="D">Play D</button><button id="stop" type="button">Stop</button></div><div class="status" id="status" aria-live="polite">Start with a low device volume. Each tone lasts one second.</div><div class="wave-grid" id="graphs"></div><div class="controls"><button id="measure" type="button" aria-expanded="false">Show measurements</button></div><div id="table" hidden></div><p class="note">If audio is unavailable or difficult to hear, use the measurements. Compare the number of cycles and the pressure amplitude. The four tones have the same duration.</p>`);if(!r)return;const $=id=>r.getElementById(id);const graphs=[{n:'I',f:220,a:.4},{n:'II',f:440,a:.4},{n:'III',f:220,a:.8},{n:'IV',f:440,a:.8}],tones={A:graphs[2],B:graphs[0],C:graphs[3],D:graphs[1]};const dur=2/220;
+ $('graphs').innerHTML=graphs.map(g=>{const X=t=>32+t/dur*270,Y=p=>56-p*38;let h=text(32,12,'Graph '+g.n)+line(32,Y(0),302,Y(0),'#777')+line(32,18,32,94,'#777');for(let j of [-.8,-.4,.4,.8])h+=line(32,Y(j),302,Y(j),'#e7e7e7')+text(27,Y(j)+4,num(j),'text-anchor="end" font-size="10"');h+=curve(path(t=>g.a*Math.sin(TAU*g.f*t),0,dur,X,Y),C)+text(32,110,'0','text-anchor="middle"')+text(302,110,'9.09 ms','text-anchor="end"');return `<svg viewBox="0 0 312 118" role="img" aria-label="Graph ${g.n}; ${g.f/110} complete cycles; amplitude ${g.a}">${h}</svg>`;}).join('');
+ $('table').innerHTML='<table class="measure"><thead><tr><th>Tone</th><th>Frequency (Hz)</th><th>Relative pressure amplitude</th></tr></thead><tbody>'+Object.entries(tones).map(([k,g])=>`<tr><td>${k}</td><td>${g.f}</td><td>${g.a}</td></tr>`).join('')+'</tbody></table>';$('measure').onclick=()=>{const show=$('table').hidden;$('table').hidden=!show;$('measure').textContent=show?'Hide measurements':'Show measurements';$('measure').setAttribute('aria-expanded',String(show));};
+ let ctx=null,osc=null,gain=null,token=0;const stop=()=>{token++;if(osc){try{osc.stop();}catch(e){}try{osc.disconnect();gain.disconnect();}catch(e){}osc=null;gain=null;}r.querySelectorAll('[data-tone]').forEach(b=>b.setAttribute('aria-pressed','false'));$('status').textContent='Stopped.';};this.stop=stop;
+ async function play(k){stop();const my=token;try{const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw new Error('Audio unavailable');if(!ctx)ctx=new AC();await ctx.resume();if(my!==token||!ctx)return;const g=tones[k],o=ctx.createOscillator(),v=ctx.createGain(),now=ctx.currentTime,level=g.a*.15;osc=o;gain=v;o.type='sine';o.frequency.setValueAtTime(g.f,now);v.gain.setValueAtTime(0,now);v.gain.linearRampToValueAtTime(level,now+.035);v.gain.setValueAtTime(level,now+.94);v.gain.linearRampToValueAtTime(0,now+1);o.connect(v);v.connect(ctx.destination);o.onended=()=>{if(osc===o){osc=null;gain=null;r.querySelectorAll('[data-tone]').forEach(b=>b.setAttribute('aria-pressed','false'));$('status').textContent='Tone '+k+' finished.';}try{o.disconnect();v.disconnect();}catch(e){}};r.querySelector(`[data-tone="${k}"]`).setAttribute('aria-pressed','true');$('status').textContent='Playing tone '+k+'…';o.start(now);o.stop(now+1.01);}catch(e){$('status').textContent='Audio is unavailable. Use the measurements below.';$('table').hidden=false;$('measure').textContent='Hide measurements';$('measure').setAttribute('aria-expanded','true');}}
+ r.querySelectorAll('[data-tone]').forEach(b=>{b.setAttribute('aria-pressed','false');b.onclick=()=>play(b.dataset.tone);});$('stop').onclick=stop;this.close=()=>{stop();if(ctx){ctx.close().catch(()=>{});ctx=null;}};
+ }
+ disconnectedCallback(){this.close?.();}
+}
+customElements.define('hw-tone-lab',ToneLab);
+// Approximate visible spectral wavelengths by piecewise RGB bands; not a colorimetric display.
+function spectralRGB(nm,amp){let r=0,g=0,b=0;if(nm<440){r=(440-nm)/60;b=1;}else if(nm<490){g=(nm-440)/50;b=1;}else if(nm<510){g=1;b=(510-nm)/20;}else if(nm<580){r=(nm-510)/70;g=1;}else if(nm<645){r=1;g=(645-nm)/65;}else r=1;const edge=nm<420?.3+.7*(nm-380)/40:nm>700?.3+.7*(780-nm)/80:1;const encode=x=>Math.round(255*Math.pow(clamp(x*edge*amp*amp,0,1),1/2.2));return `rgb(${encode(r)},${encode(g)},${encode(b)})`;}
+class LightLab extends HTMLElement{
+ connectedCallback(){const r=init(this,`<svg id="chart" viewBox="0 0 720 168" role="img" aria-label="Electric field oscillation of monochromatic light"></svg><div id="swatch" class="swatch" aria-hidden="true"></div><div class="caption" id="label"></div><div class="controls"><label for="freq">Frequency (THz)</label><input id="freq" type="range" min="430" max="750" step="10" value="550"/><output id="fv" class="value"></output></div><div class="controls"><label for="amp">Relative amplitude</label><input id="amp" type="range" min="0.2" max="1" step="0.1" value="0.4"/><output id="av" class="value"></output></div><div class="controls"><button id="reset" type="button">Reset</button></div><div class="readout" id="values"></div><p class="note">The graph shows the electric field at a fixed location over a very short time. The screen color is an approximate representation of spectral hue, not actual monochromatic light. Brightness is illustrative; relative intensity is calculated as A².</p>`);if(!r)return;const $=id=>r.getElementById(id);const draw=()=>{const f=Number($('freq').value),a=Number($('amp').value),nm=299792.458/f,X=t=>45+t/10*655,Y=v=>77-v*58;const col=spectralRGB(nm,1),hue=nm>=620?'red':nm>=590?'orange':nm>=570?'yellow':nm>=495?'green':nm>=450?'blue':'violet';let h=line(45,19,45,135,'#777')+line(45,77,700,77,'#777');for(let j of [-1,-.5,.5,1])h+=line(45,Y(j),700,Y(j),'#e4e4e4')+text(37,Y(j)+4,j,'text-anchor="end"');for(let j=0;j<=10;j+=2)h+=line(X(j),19,X(j),135,'#e4e4e4')+text(X(j),150,j,'text-anchor="middle"');h+=text(700,165,'Time (fs)','text-anchor="end"')+curve(path(t=>a*Math.sin(TAU*f*t/1000),0,10,X,Y),spectralRGB(nm,.64),'style="stroke-width:2.4"');$('chart').innerHTML=h;$('swatch').style.background=spectralRGB(nm,a);$('label').textContent='Approximate '+hue+' light';$('fv').textContent=f;$('av').textContent=num(a);$('values').innerHTML=`<span>Wavelength in vacuum: ${num(nm,0)} nm</span><span>Period: ${num(1000/f)} fs</span><span>Relative intensity: ${num(a*a,2)}</span>`;};$('freq').oninput=draw;$('amp').oninput=draw;$('reset').onclick=()=>{$('freq').value=550;$('amp').value=.4;draw();};draw();}
+}
+customElements.define('hw-light-lab',LightLab);
+})();
+</script>
+<script>
+  /* Only when the shared renderer cannot load (for example, a local file preview).
+     No grading, submission, or roster functionality is attempted in preview mode. */
+  window.hwCoreUnavailable=false;
+  document.addEventListener('DOMContentLoaded',()=>{
+    if(!window.hwCoreUnavailable)return;
+    const host=document.getElementById('hw-root'), data=window.homeworkData;
+    host.classList.add('local-preview');host.replaceChildren();
+    const heading=document.createElement('h1');heading.textContent=data.title;host.append(heading);
+    const note=document.createElement('p');note.className='preview-note';note.textContent='Local preview — the school homework system is not connected. Submission is disabled.';host.append(note);
+    data.questions.forEach((q,i)=>{
+      const section=document.createElement('section');section.className='preview-question';
+      const h=document.createElement('h2');h.textContent=String(i+1)+'.';section.append(h);
+      const stem=document.createElement('div');stem.innerHTML=q.stem;section.append(stem);
+      if(q.media){const media=document.createElement('div');media.innerHTML=q.media;section.append(media);}
+      q.choices.forEach((choice,j)=>{const label=document.createElement('label');label.className='preview-choice';const input=document.createElement('input');input.type='radio';input.name='q'+i;input.value='ABCDEF'[j];label.append(input,document.createTextNode('ABCDEF'[j]+'. '));const content=document.createElement('span');content.innerHTML=choice;label.append(content);section.append(label);});host.append(section);
+    });
+    if(window.MathJax?.typesetPromise)window.MathJax.typesetPromise([host]).catch(()=>{});
+  });
+  </script>
+  <link rel="stylesheet" href="/math-homework/assets/core-rich.css" />
+  <script defer src="/math-homework/assets/core-rich.js" onerror="window.hwCoreUnavailable=true"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <style>
+    .local-preview{max-width:850px;margin:20px auto;padding:0 16px;font:17px/1.55 Georgia,"Times New Roman",serif;color:#222}
+    .local-preview h1{font-size:1.65rem;line-height:1.3}.local-preview h2{font-size:1.1rem;margin:0}
+    .preview-note{background:#f5f5f5;padding:12px;border:1px solid #bbb}.preview-question{border-top:1px solid #cbd5e1;padding:18px 0}
+    .preview-choice{display:flex;align-items:baseline;gap:8px;padding:6px 0}.preview-choice input{flex:none}
+    .local-preview figure{margin:12px 0}.local-preview figcaption{text-align:center;color:#475569;font-size:.9em}
+    hw-trig-trace,hw-trig-transform,hw-tone-lab,hw-light-lab{display:block;width:100%;max-width:800px;margin:0 auto}
+  </style>
+</head>
+<body>
+  <div id="hw-root">Loading…</div>
+</body>
+</html>
