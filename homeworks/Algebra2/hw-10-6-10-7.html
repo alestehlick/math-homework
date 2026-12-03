@@ -15,6 +15,8 @@
    Q11–16: transformations, graph recognition, reversal and sufficiency.
    Q17–21: sound and light; Q22–23: guided reconstruction and checking an alternative solution.
    Revision: Q7–8, Q11–16, Q19, Q21–23 reworked around graph behavior, amplitude and angular frequency.
+   Language revision: precise descriptions of transformations and air/electromagnetic vibrations;
+   Q7 and Q10 controls clarified. Mathematical content and answer key retained.
    No interval notation; direct questions precede guided applications.
    Physics facts are supplied in the stems; angular frequency is the only frequency used in student-facing text.
    IMAGE FILES: no user-supplied images. Model-generated: 10-6-14.png (LaTeX/TikZ).
@@ -112,7 +114,7 @@ window.homeworkData = {
       },
       /* Q7 */
       {
-        stem: String.raw`<p>In Figure 1, start at \(x=\frac\pi4\) and add \(2\pi\). The point makes one complete turn. A graph is called periodic if the same shape repeats indefinitely. Which of the three function values are unchanged?</p>`,
+        stem: String.raw`<p>In Figure 1, start at \(x=\frac\pi4\) and add \(2\pi\). The point makes one complete turn. A function is periodic if its graph repeats at equal horizontal distances. Which of the three function values are unchanged?</p>`,
         choiceWrap: false,
         choices: [
           String.raw`Sine and cosine only.`,
@@ -151,7 +153,7 @@ window.homeworkData = {
       },
       /* Q10 */
       {
-        stem: String.raw`<p>Compare the graphs of sine and cosine in Figure 1. The first maximum of sine for \(x\ge 0\) is at \(x=\frac\pi2\), while cosine has a maximum at \(x=0\). What is the shortest horizontal shift that takes the sine graph onto the cosine graph?</p>`,
+        stem: String.raw`<p>Select Sine and cosine in Figure 1. Compare the two graphs. The first maximum of sine for \(x\ge 0\) is at \(x=\frac\pi2\), while cosine has a maximum at \(x=0\). What is the shortest horizontal shift that takes the sine graph onto the cosine graph?</p>`,
         choiceWrap: false,
         choices: [
           String.raw`Right by \(\frac{3\pi}2\).`,
@@ -164,29 +166,29 @@ window.homeworkData = {
       },
       /* Q11 */
       {
-        stem: String.raw`<p>In \(y=A\sin(\omega x)\) and \(y=A\cos(\omega x)\), where \(A&gt;0\) and \(\omega&gt;0\), \(A\) is the amplitude and \(\omega\) is the angular frequency.</p><p>In Figure 2, set \(A=2,\ \omega=1\). Then set \(A=1,\ \omega=2\). Compare both sine graphs with \(y=\sin x\). Which statement is correct?</p>`,
+        stem: String.raw`<p>In \(y=A\sin(\omega x)\) and \(y=A\cos(\omega x)\), where \(A&gt;0\) and \(\omega&gt;0\), \(A\) is the amplitude and \(\omega\) is the angular frequency.</p><p>In Figure 2, set \(A=2,\ \omega=1\). Then set \(A=1,\ \omega=2\). Compare each resulting graph with \(y=\sin x\). Which statement is correct?</p>`,
         media: String.raw`<figure><hw-trig-transform></hw-trig-transform><figcaption>Figure 2. The effects of amplitude and angular frequency. The dashed curve is the original function.</figcaption></figure>`,
         choiceWrap: false,
         choices: [
-          String.raw`The first graph is narrower; the second is taller.`,
-          String.raw`Both graphs are taller.`,
-          String.raw`Both graphs are narrower.`,
-          String.raw`The first graph is wider; the second is shorter.`,
-          String.raw`The first graph is taller; the second is wider.`,
-          String.raw`The first graph is taller; the second is narrower.`
+          String.raw`The first graph is compressed horizontally; the second is stretched vertically.`,
+          String.raw`Both graphs are stretched vertically.`,
+          String.raw`Both graphs are compressed horizontally.`,
+          String.raw`The first graph is stretched horizontally; the second is compressed vertically.`,
+          String.raw`The first graph is stretched vertically; the second is stretched horizontally.`,
+          String.raw`The first graph is stretched vertically; the second is compressed horizontally.`
         ]
       },
       /* Q12 */
       {
-        stem: String.raw`<p>Compare \(y=\cos x\) with \(y=\frac12\cos\left(\frac x2\right)\). What happens to the height and width of the waves? Use Figure 2 if needed.</p>`,
+        stem: String.raw`<p>Compare \(y=\cos x\) with \(y=\frac12\cos\left(\frac x2\right)\). How do the vertical and horizontal distances change from the first graph to the second? Use Figure 2 if needed.</p>`,
         choiceWrap: false,
         choices: [
-          String.raw`They become half as tall and twice as wide.`,
-          String.raw`They become twice as tall and half as wide.`,
-          String.raw`They become half as tall and half as wide.`,
-          String.raw`They become twice as tall and twice as wide.`,
-          String.raw`Their height stays the same; they become twice as wide.`,
-          String.raw`They become half as tall; their width stays the same.`
+          String.raw`Vertical distances are halved; horizontal distances are doubled.`,
+          String.raw`Vertical distances are doubled; horizontal distances are halved.`,
+          String.raw`Both vertical and horizontal distances are halved.`,
+          String.raw`Both vertical and horizontal distances are doubled.`,
+          String.raw`Vertical distances are unchanged; horizontal distances are doubled.`,
+          String.raw`Vertical distances are halved; horizontal distances are unchanged.`
         ]
       },
       /* Q13 */
@@ -218,7 +220,7 @@ window.homeworkData = {
       },
       /* Q15 */
       {
-        stem: String.raw`<p>A function has the form \(y=A\sin(\omega x)\), with \(A&gt;0\) and \(\omega&gt;0\). Its range is \(-4\le y\le 4\). Its graph completes three full waves from \(x=0\) to \(x=2\pi\). Find its equation.</p>`,
+        stem: String.raw`<p>A function has the form \(y=A\sin(\omega x)\), with \(A&gt;0\) and \(\omega&gt;0\). Its range is \(-4\le y\le 4\). Its graph shows three complete oscillations from \(x=0\) to \(x=2\pi\). Find its equation.</p>`,
         choiceWrap: false,
         choices: [
           String.raw`\(y=3\sin(4x)\)`,
@@ -244,8 +246,8 @@ window.homeworkData = {
       },
       /* Q17 */
       {
-        stem: String.raw`<p>Figure 4 shows four sounds and four graphs. A larger angular frequency gives a higher note and more waves in the same time. A larger amplitude makes these sounds louder.</p><p>Listen to sounds A, B, C and D at a comfortable volume. Match them to graphs I, II, III and IV. If you cannot hear the sounds, select Show measurements and compare the angular frequencies and amplitudes.</p>`,
-        media: String.raw`<figure><hw-tone-lab></hw-tone-lab><figcaption>Figure 4. Four sounds. The graphs show the same length of time and use the same vertical scale.</figcaption></figure>`,
+        stem: String.raw`<p>Sound in air is a vibration of the air. The graphs in Figure 4 show how air pressure varies with time. A larger angular frequency corresponds to a more rapid vibration and a higher pitch. For these sounds, a larger amplitude corresponds to greater loudness.</p><p>Listen to sounds A, B, C and D at a comfortable volume. Match them to graphs I, II, III and IV. If you cannot hear the sounds, select Show measurements and compare the angular frequencies and amplitudes.</p>`,
+        media: String.raw`<figure><hw-tone-lab></hw-tone-lab><figcaption>Figure 4. Air pressure as a function of time for four pure tones. All graphs use the same scales.</figcaption></figure>`,
         choiceWrap: false,
         choices: [
           String.raw`I, III, II, IV`,
@@ -258,7 +260,7 @@ window.homeworkData = {
       },
       /* Q18 */
       {
-        stem: String.raw`<p>Two sounds are represented by \(p_1(t)=0.2\sin(880\pi t)\) and \(p_2(t)=0.4\sin(880\pi t)\). A larger angular frequency gives a higher note. A larger amplitude makes these sounds louder. Compare the second sound with the first.</p>`,
+        stem: String.raw`<p>The pressure variations of two sounds are represented by \(p_1(t)=0.2\sin(880\pi t)\) and \(p_2(t)=0.4\sin(880\pi t)\). A larger angular frequency corresponds to a higher pitch. For these sounds, a larger amplitude corresponds to greater loudness. Compare the second sound with the first.</p>`,
         choiceWrap: false,
         choices: [
           String.raw`Twice the angular frequency and twice the amplitude; higher pitch and louder.`,
@@ -271,7 +273,7 @@ window.homeworkData = {
       },
       /* Q19 */
       {
-        stem: String.raw`<p>A sound is represented by \(p(t)=0.15\sin(660\pi t)\), where \(t\) is time in seconds. A larger angular frequency gives a higher note; a larger amplitude makes the sound louder. Which function represents a sound with twice the amplitude and half the angular frequency?</p>`,
+        stem: String.raw`<p>The pressure variation of a sound is represented by \(p(t)=0.15\sin(660\pi t)\), where \(t\) is time in seconds. Which function represents a vibration with twice the amplitude and half the angular frequency?</p>`,
         choiceWrap: false,
         choices: [
           String.raw`\(p(t)=0.30\sin(1320\pi t)\)`,
@@ -284,8 +286,8 @@ window.homeworkData = {
       },
       /* Q20 */
       {
-        stem: String.raw`<p>For light of a single color, the angular frequency determines the color. In this model, the intensity (a measure of the strength of the light) is \(I=A^2\), where \(A\) is the relative amplitude.</p><p>In Figure 5, keep the angular frequency fixed and increase the amplitude from \(0.4\) to \(0.8\). What happens to the intensity and color?</p>`,
-        media: String.raw`<figure><hw-light-lab></hw-light-lab><figcaption>Figure 5. A model of light of a single color. The screen colors and brightness are approximate.</figcaption></figure>`,
+        stem: String.raw`<p>Light is an electromagnetic vibration. For light of a single color, the angular frequency determines its color. In this model, the relative intensity (a measure of the strength of the light) is \(I=A^2\), where \(A\) is the relative amplitude.</p><p>In Figure 5, keep the angular frequency fixed and increase the amplitude from \(0.4\) to \(0.8\). What happens to the intensity and color?</p>`,
+        media: String.raw`<figure><hw-light-lab></hw-light-lab><figcaption>Figure 5. A model of electromagnetic vibration. The displayed colors and brightness are approximate.</figcaption></figure>`,
         choiceWrap: false,
         choices: [
           String.raw`The intensity becomes four times as large; the color stays the same.`,
@@ -298,20 +300,20 @@ window.homeworkData = {
       },
       /* Q21 */
       {
-        stem: String.raw`<p>Red light and blue light have the same amplitude. Blue light has a larger angular frequency than red light. In this model, equal amplitudes give equal intensities. Which statement describes their wave graphs over the same length of time?</p>`,
+        stem: String.raw`<p>Red light and blue light are electromagnetic vibrations of different angular frequencies. Blue light has the larger angular frequency. Suppose their amplitudes are equal. In this model, equal amplitudes give equal intensities. Which statement correctly compares the two vibrations?</p>`,
         choiceWrap: false,
         choices: [
-          String.raw`Blue light makes more waves and has greater intensity.`,
-          String.raw`Both make the same number of waves; blue light has greater intensity.`,
-          String.raw`Blue light makes more waves and has smaller intensity.`,
-          String.raw`Blue light makes more waves; the intensities are equal.`,
-          String.raw`Red light makes more waves; the intensities are equal.`,
-          String.raw`Both make the same number of waves; red light has greater intensity.`
+          String.raw`Blue light oscillates more rapidly and has greater intensity.`,
+          String.raw`Both oscillate at the same rate; blue light has greater intensity.`,
+          String.raw`Blue light oscillates more rapidly and has lower intensity.`,
+          String.raw`Blue light oscillates more rapidly; the intensities are equal.`,
+          String.raw`Red light oscillates more rapidly; the intensities are equal.`,
+          String.raw`Both oscillate at the same rate; red light has greater intensity.`
         ]
       },
       /* Q22 */
       {
-        stem: String.raw`<p>A sound is represented by \(p(t)=A\sin(\omega t)\), where \(A&gt;0\), \(\omega&gt;0\) and \(t\) is time in seconds.</p><p>The graph first reaches its maximum of \(0.4\) at \(t=0.001\). Recall that sine first reaches its maximum of \(1\) at \(\frac\pi2\). Thus, \(\omega\cdot0.001=\frac\pi2\). Find the equation of the sound.</p>`,
+        stem: String.raw`<p>The pressure variation of a sound is represented by \(p(t)=A\sin(\omega t)\), where \(A&gt;0\), \(\omega&gt;0\) and \(t\) is time in seconds.</p><p>The graph first reaches its maximum of \(0.4\) at \(t=0.001\). Recall that sine first reaches its maximum of \(1\) at \(\frac\pi2\). Thus, \(\omega\cdot0.001=\frac\pi2\). Find the equation for the pressure variation.</p>`,
         choiceWrap: false,
         choices: [
           String.raw`\(p(t)=0.8\sin(500\pi t)\)`,
@@ -362,7 +364,7 @@ class TrigTrace extends HTMLElement{
   const r=init(this,`<div class="controls"><label for="which">Function</label><select id="which"><option value="both">Sine and cosine</option><option value="sin">Sine</option><option value="cos">Cosine</option><option value="tan">Tangent</option></select><button id="back" type="button" aria-label="Subtract one revolution">−2π</button><button id="next" type="button" aria-label="Add one revolution">+2π</button><button id="reset" type="button">Reset</button></div>
   <svg id="chart" viewBox="0 0 760 280" role="img" aria-label="A rotating point on a unit circle and the graph of the selected trigonometric function"></svg>
   <div class="controls"><button id="play" type="button">Play</button><label for="dir">Direction</label><select id="dir"><option value="1">Positive</option><option value="-1">Negative</option></select><label for="rot">Rotation</label><input id="rot" type="range" min="-360" max="360" step="1" value="0"/><output id="xval" class="value"></output></div>
-  <div class="controls" aria-label="Set a rotation relative to the origin"><button type="button" data-x="-180">−π</button><button type="button" data-x="-91">−91π/180</button><button type="button" data-x="-90">−π/2</button><button type="button" data-x="-89">−89π/180</button><button type="button" data-x="0">0</button><button type="button" data-x="90">π/2</button><button type="button" data-x="180">π</button><button type="button" data-x="360">2π</button></div>
+  <div class="controls" aria-label="Set a rotation relative to the origin"><button type="button" data-x="-180">−π</button><button type="button" data-x="-91">−91π/180</button><button type="button" data-x="-90">−π/2</button><button type="button" data-x="-89">−89π/180</button><button type="button" data-x="0">0</button><button type="button" data-x="45">π/4</button><button type="button" data-x="90">π/2</button><button type="button" data-x="180">π</button><button type="button" data-x="360">2π</button></div>
   <div class="readout" id="values" aria-live="off"></div><p class="note">The graph is drawn as the point turns. For tangent, the dashed vertical lines show where the function is undefined. An arrow on the tangent line means that the intersection lies outside the drawing. Values are rounded when necessary.</p>`);
   if(!r)return;const $=id=>r.getElementById(id), slider=$('rot'),svg=$('chart');let deg=0,center=0,running=false,frame=0,last=0,cont=0;
   const stop=()=>{running=false;cancelAnimationFrame(frame);$('play').textContent='Play';}; this.stop=stop;
@@ -392,7 +394,7 @@ class TrigTransform extends HTMLElement{
 }
 customElements.define('hw-trig-transform',TrigTransform);
 class ToneLab extends HTMLElement{
- connectedCallback(){const r=init(this,`<div class="controls"><button type="button" class="tone-button" data-tone="A">Play A</button><button type="button" class="tone-button" data-tone="B">Play B</button><button type="button" class="tone-button" data-tone="C">Play C</button><button type="button" class="tone-button" data-tone="D">Play D</button><button id="stop" type="button">Stop</button></div><div class="status" id="status" aria-live="polite">Start with a low device volume. Each tone lasts one second.</div><div class="wave-grid" id="graphs"></div><div class="controls"><button id="measure" type="button" aria-expanded="false">Show measurements</button></div><div id="table" hidden></div><p class="note">If you cannot hear the sounds clearly, use the measurements. Compare the number of waves and their height. All four sounds last one second.</p>`);if(!r)return;const $=id=>r.getElementById(id);const graphs=[{n:'I',w:440,a:.4},{n:'II',w:880,a:.4},{n:'III',w:440,a:.8},{n:'IV',w:880,a:.8}],tones={A:graphs[2],B:graphs[0],C:graphs[3],D:graphs[1]};const dur=1/110;
+ connectedCallback(){const r=init(this,`<div class="controls"><button type="button" class="tone-button" data-tone="A">Play A</button><button type="button" class="tone-button" data-tone="B">Play B</button><button type="button" class="tone-button" data-tone="C">Play C</button><button type="button" class="tone-button" data-tone="D">Play D</button><button id="stop" type="button">Stop</button></div><div class="status" id="status" aria-live="polite">Start with a low device volume. Each tone lasts one second.</div><div class="wave-grid" id="graphs"></div><div class="controls"><button id="measure" type="button" aria-expanded="false">Show measurements</button></div><div id="table" hidden></div><p class="note">If you cannot hear the sounds clearly, use the measurements. Compare the rate of oscillation and the amplitude of each graph. All four sounds last one second.</p>`);if(!r)return;const $=id=>r.getElementById(id);const graphs=[{n:'I',w:440,a:.4},{n:'II',w:880,a:.4},{n:'III',w:440,a:.8},{n:'IV',w:880,a:.8}],tones={A:graphs[2],B:graphs[0],C:graphs[3],D:graphs[1]};const dur=1/110;
  $('graphs').innerHTML=graphs.map(g=>{const X=t=>32+t/dur*270,Y=p=>56-p*38;let h=text(32,12,'Graph '+g.n)+line(32,Y(0),302,Y(0),'#777')+line(32,18,32,94,'#777');for(let j of [-.8,-.4,.4,.8])h+=line(32,Y(j),302,Y(j),'#e7e7e7')+text(27,Y(j)+4,num(j),'text-anchor="end" font-size="10"');h+=curve(path(t=>g.a*Math.sin(PI*g.w*t),0,dur,X,Y),C)+text(32,110,'0','text-anchor="middle"')+text(302,110,'0.00909 s','text-anchor="end"');return `<svg viewBox="0 0 312 118" role="img" aria-label="Graph ${g.n}; ${g.w/220} complete cycles; amplitude ${g.a}">${h}</svg>`;}).join('');
  $('table').innerHTML='<table class="measure"><thead><tr><th>Tone</th><th>Angular frequency (rad/s)</th><th>Amplitude</th></tr></thead><tbody>'+Object.entries(tones).map(([k,g])=>`<tr><td>${k}</td><td>${g.w}π</td><td>${g.a}</td></tr>`).join('')+'</tbody></table>';$('measure').onclick=()=>{const show=$('table').hidden;$('table').hidden=!show;$('measure').textContent=show?'Hide measurements':'Show measurements';$('measure').setAttribute('aria-expanded',String(show));};
  let ctx=null,osc=null,gain=null,token=0;const stop=()=>{token++;if(osc){try{osc.stop();}catch(e){}try{osc.disconnect();gain.disconnect();}catch(e){}osc=null;gain=null;}r.querySelectorAll('[data-tone]').forEach(b=>b.setAttribute('aria-pressed','false'));$('status').textContent='Stopped.';};this.stop=stop;
@@ -405,7 +407,7 @@ customElements.define('hw-tone-lab',ToneLab);
 // Approximate visible spectral wavelengths by piecewise RGB bands; not a colorimetric display.
 function spectralRGB(nm,amp){let r=0,g=0,b=0;if(nm<440){r=(440-nm)/60;b=1;}else if(nm<490){g=(nm-440)/50;b=1;}else if(nm<510){g=1;b=(510-nm)/20;}else if(nm<580){r=(nm-510)/70;g=1;}else if(nm<645){r=1;g=(645-nm)/65;}else r=1;const edge=nm<420?.3+.7*(nm-380)/40:nm>700?.3+.7*(780-nm)/80:1;const encode=x=>Math.round(255*Math.pow(clamp(x*edge*amp*amp,0,1),1/2.2));return `rgb(${encode(r)},${encode(g)},${encode(b)})`;}
 class LightLab extends HTMLElement{
- connectedCallback(){const r=init(this,`<svg id="chart" viewBox="0 0 720 168" role="img" aria-label="Wave graph for light of a single color"></svg><div id="swatch" class="swatch" aria-hidden="true"></div><div class="caption" id="label"></div><div class="controls"><label for="freq">Angular frequency (×10¹⁵ rad/s)</label><input id="freq" type="range" min="2.7" max="4.7" step="0.1" value="3.5"/><output id="fv" class="value"></output></div><div class="controls"><label for="amp">Relative amplitude</label><input id="amp" type="range" min="0.2" max="1" step="0.1" value="0.4"/><output id="av" class="value"></output></div><div class="controls"><button id="reset" type="button">Reset</button></div><div class="readout" id="values"></div><p class="note">The graph shows how the wave changes with time. The colors and brightness on the screen are approximate. Relative intensity = A².</p>`);if(!r)return;const $=id=>r.getElementById(id);const draw=()=>{const w=Number($('freq').value),a=Number($('amp').value),nm=299.792458*TAU/w,X=t=>45+t/10*655,Y=v=>77-v*58;const col=spectralRGB(nm,1),hue=nm>=620?'red':nm>=590?'orange':nm>=570?'yellow':nm>=495?'green':nm>=450?'blue':'violet';let h=line(45,19,45,135,'#777')+line(45,77,700,77,'#777');for(let j of [-1,-.5,.5,1])h+=line(45,Y(j),700,Y(j),'#e4e4e4')+text(37,Y(j)+4,j,'text-anchor="end"');for(let j=0;j<=10;j+=2)h+=line(X(j),19,X(j),135,'#e4e4e4')+text(X(j),150,j,'text-anchor="middle"');h+=text(700,165,'Time (×10⁻¹⁵ s)','text-anchor="end"')+curve(path(t=>a*Math.sin(w*t),0,10,X,Y),spectralRGB(nm,.64),'style="stroke-width:2.4"');$('chart').innerHTML=h;$('swatch').style.background=spectralRGB(nm,a);$('label').textContent='Approximate '+hue+' light';$('fv').textContent=num(w,1);$('av').textContent=num(a);$('values').innerHTML=`<span>Relative intensity: ${num(a*a,2)}</span>`;};$('freq').oninput=draw;$('amp').oninput=draw;$('reset').onclick=()=>{$('freq').value=3.5;$('amp').value=.4;draw();};draw();}
+ connectedCallback(){const r=init(this,`<svg id="chart" viewBox="0 0 720 168" role="img" aria-label="Wave graph for light of a single color"></svg><div id="swatch" class="swatch" aria-hidden="true"></div><div class="caption" id="label"></div><div class="controls"><label for="freq">Angular frequency (×10¹⁵ rad/s)</label><input id="freq" type="range" min="2.7" max="4.7" step="0.1" value="3.5"/><output id="fv" class="value"></output></div><div class="controls"><label for="amp">Relative amplitude</label><input id="amp" type="range" min="0.2" max="1" step="0.1" value="0.4"/><output id="av" class="value"></output></div><div class="controls"><button id="reset" type="button">Reset</button></div><div class="readout" id="values"></div><p class="note">The graph represents the electric field of the light at a fixed point as time passes. The colors and brightness on the screen are approximate. Relative intensity = A².</p>`);if(!r)return;const $=id=>r.getElementById(id);const draw=()=>{const w=Number($('freq').value),a=Number($('amp').value),nm=299.792458*TAU/w,X=t=>45+t/10*655,Y=v=>77-v*58;const col=spectralRGB(nm,1),hue=nm>=620?'red':nm>=590?'orange':nm>=570?'yellow':nm>=495?'green':nm>=450?'blue':'violet';let h=line(45,19,45,135,'#777')+line(45,77,700,77,'#777');for(let j of [-1,-.5,.5,1])h+=line(45,Y(j),700,Y(j),'#e4e4e4')+text(37,Y(j)+4,j,'text-anchor="end"');for(let j=0;j<=10;j+=2)h+=line(X(j),19,X(j),135,'#e4e4e4')+text(X(j),150,j,'text-anchor="middle"');h+=text(700,165,'Time (×10⁻¹⁵ s)','text-anchor="end"')+curve(path(t=>a*Math.sin(w*t),0,10,X,Y),spectralRGB(nm,.64),'style="stroke-width:2.4"');$('chart').innerHTML=h;$('swatch').style.background=spectralRGB(nm,a);$('label').textContent='Approximate '+hue+' light';$('fv').textContent=num(w,1);$('av').textContent=num(a);$('values').innerHTML=`<span>Relative intensity: ${num(a*a,2)}</span>`;};$('freq').oninput=draw;$('amp').oninput=draw;$('reset').onclick=()=>{$('freq').value=3.5;$('amp').value=.4;draw();};draw();}
 }
 customElements.define('hw-light-lab',LightLab);
 })();
