@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homework 10-5 and 10-6 (Geometry)</title>
+  <script>
+    /* =========================
+       Homework 10-5 and 10-6 — Polyhedra and Spheres (Geometry)
+       Adapted for /math-homework/assets/core-rich.js
+       SOURCE REFERENCES: No original exercise sets were supplied.
+       All Q1–Q16 are model-authored from the teacher's description of the lessons
+       and the approved 16-question proposal.
+       Q1–Q2: counting and Euler's relation; Q3–Q4: proof invariants;
+       Q5–Q8: regularity, classification inequality and incidence counting;
+       Q9–Q11: relative positions, tangent theorem and converse;
+       Q12–Q15: sections, great circles, and the two possible plane configurations;
+       Q16: transfer of Euler's relation to truncation.
+       IMAGE FILES (all model-generated with LaTeX/TikZ, using tkz-euclide for
+       the planar geometric constructions):
+       10-5-1.png, 10-5-4.png, 10-5-12.png, 10-5-16.png.
+       Combined assignment uses the first section (10-5) as its image prefix;
+       final local question numbers identify each PNG. PNGs live beside this HTML.
+       No user-supplied figures or interactive constructions.
+       ========================= */
+    window.homeworkData = {
+      classId: "Geometry",
+      id: "Homework 10-5 and 10-6",
+      title: "Homework 10-5 and 10-6 — Polyhedra and Spheres",
+      graphics: String.raw``,
+      answerKey: ["C", "E", "A", "D", "B", "F", "C", "E", "A", "D", "F", "B", "C", "E", "D", "A"],
+      questions: [
+        /* Q1 */
+        {
+          stem: String.raw`<p>Consider the pentagonal prism in Figure 1. Determine its number of vertices, edges and faces, in that order.</p>`,
+          media: String.raw`<figure><img src="10-5-1.png" alt="Wireframe pentagonal prism" /><figcaption>Figure 1</figcaption></figure>`,
+          choices: [
+            String.raw`\((10,15,5)\)`,
+            String.raw`\((10,10,7)\)`,
+            String.raw`\((10,15,7)\)`,
+            String.raw`\((5,10,7)\)`,
+            String.raw`\((10,20,7)\)`,
+            String.raw`\((12,18,8)\)`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q2 */
+        {
+          stem: String.raw`<p>A convex polyhedron has 12 vertices and 18 edges. How many faces does it have?</p>`,
+          choices: [
+            String.raw`\(4\)`,
+            String.raw`\(6\)`,
+            String.raw`\(10\)`,
+            String.raw`\(12\)`,
+            String.raw`\(8\)`,
+            String.raw`\(7\)`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q3 */
+        {
+          stem: String.raw`<p>In the proof of Euler’s relation, the surface of a convex polyhedron is represented by a connected planar graph. The exterior region is counted as one face. An edge separating two distinct regions is erased, merging the regions into one, while its endpoints are retained. Which statement correctly describes the change?</p>`,
+          choices: [
+            String.raw`\(v\) is unchanged; \(e\) and \(f\) decrease by 1; \(v-e+f\) is unchanged.`,
+            String.raw`\(v\) and \(f\) are unchanged; \(e\) decreases by 1; \(v-e+f\) increases by 1.`,
+            String.raw`\(v\) is unchanged; \(e\) decreases by 1 and \(f\) increases by 1; \(v-e+f\) increases by 2.`,
+            String.raw`\(v\) decreases by 2, \(e\) decreases by 1 and \(f\) decreases by 1; \(v-e+f\) decreases by 2.`,
+            String.raw`\(v\) and \(e\) decrease by 1; \(f\) is unchanged; \(v-e+f\) is unchanged.`,
+            String.raw`\(v\) and \(e\) are unchanged; \(f\) decreases by 1; \(v-e+f\) decreases by 1.`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q4 */
+        {
+          stem: String.raw`<p>After successive erasures of edges in Euler’s proof, a tree is obtained. A vertex belonging to exactly one edge, such as \(A\) in Figure 2, is removed together with that edge. Which expression is unchanged under every such removal?</p>`,
+          media: String.raw`<figure><img src="10-5-4.png" alt="A tree with a terminal vertex A" /><figcaption>Figure 2</figcaption></figure>`,
+          choices: [
+            String.raw`\(v+e\)`,
+            String.raw`\(2v-e\)`,
+            String.raw`\(ve\)`,
+            String.raw`\(v-e\)`,
+            String.raw`\(v-2e\)`,
+            String.raw`\(2e-v\)`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q5 */
+        {
+          stem: String.raw`<p>Which condition characterizes a Platonic solid among convex polyhedra?</p>`,
+          choices: [
+            String.raw`All faces are regular polygons, and all edges have the same length.`,
+            String.raw`All faces are congruent regular polygons, and the same number of faces meet at every vertex.`,
+            String.raw`All faces are congruent regular polygons, with no restriction on the number of faces meeting at each vertex.`,
+            String.raw`All faces are congruent polygons, not necessarily regular, and the same number of faces meet at every vertex.`,
+            String.raw`All faces are regular polygons, not necessarily congruent, and the same number of faces meet at every vertex.`,
+            String.raw`The same number of edges meet at every vertex, and every face has the same number of sides.`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q6 */
+        {
+          stem: String.raw`<p>Let \(p\) denote the number of sides of each face of a Platonic solid and \(q\) the number of faces meeting at each vertex. Which of the following pairs \((p,q)\) can occur?</p>`,
+          choices: [
+            String.raw`\((3,6)\)`,
+            String.raw`\((4,4)\)`,
+            String.raw`\((5,4)\)`,
+            String.raw`\((6,3)\)`,
+            String.raw`\((3,7)\)`,
+            String.raw`\((5,3)\)`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q7 */
+        {
+          stem: String.raw`<p>In the proof that there are only five Platonic solids, the inequality \((p-2)(q-2)\lt 6\) is obtained. Why must the inequality be strict?</p>`,
+          choices: [
+            String.raw`The sum of the face angles at a vertex must be less than \(180^\circ\).`,
+            String.raw`The sum of the face angles at a vertex must equal \(360^\circ\), but the number of faces must be less than 6.`,
+            String.raw`If the sum of the face angles at a vertex is \(360^\circ\), they form a flat configuration rather than a genuine vertex of a convex solid.`,
+            String.raw`The sum of the face angles at a vertex must be greater than \(360^\circ\) for the faces to enclose space.`,
+            String.raw`Equality would require one of the individual face angles to be \(180^\circ\).`,
+            String.raw`Equality would require a different number of faces to meet at different vertices.`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q8 */
+        {
+          stem: String.raw`<p>An icosahedron has 20 equilateral triangular faces, with five faces meeting at each vertex. Determine its number of edges and vertices, in that order.</p>`,
+          choices: [
+            String.raw`\((60,12)\)`,
+            String.raw`\((30,20)\)`,
+            String.raw`\((20,12)\)`,
+            String.raw`\((30,10)\)`,
+            String.raw`\((30,12)\)`,
+            String.raw`\((60,42)\)`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q9 */
+        {
+          stem: String.raw`<p>A sphere has radius 10 cm. The distances from its center to three planes \(\alpha\), \(\beta\) and \(\gamma\) are 6 cm, 10 cm and 12 cm, respectively. Classify the planes, in that order, as secant, tangent or exterior to the sphere.</p>`,
+          choices: [
+            String.raw`Secant, tangent, exterior`,
+            String.raw`Tangent, secant, exterior`,
+            String.raw`Exterior, tangent, secant`,
+            String.raw`Secant, secant, exterior`,
+            String.raw`Secant, exterior, exterior`,
+            String.raw`Exterior, secant, tangent`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q10 */
+        {
+          stem: String.raw`<p>A plane is tangent to a sphere with center \(O\) at \(P\). Let \(A\) and \(B\) be two other distinct points of the plane. Which pair of angles must both be right angles?</p>`,
+          choices: [
+            String.raw`\(\angle OAP\) and \(\angle OBP\)`,
+            String.raw`\(\angle POA\) and \(\angle POB\)`,
+            String.raw`\(\angle APB\) and \(\angle OPA\)`,
+            String.raw`\(\angle OPA\) and \(\angle OPB\)`,
+            String.raw`\(\angle OAP\) and \(\angle OPB\)`,
+            String.raw`\(\angle OPA\) and \(\angle POB\)`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q11 */
+        {
+          stem: String.raw`<p>Let \(P\) be a point on a sphere with center \(O\), and let \(\alpha\) be a plane through \(P\). Which condition is sufficient to prove that \(\alpha\) is tangent to the sphere at \(P\)?</p>`,
+          choices: [
+            String.raw`The plane \(\alpha\) contains the line through \(O\) and \(P\).`,
+            String.raw`The line through \(O\) and \(P\) is perpendicular to one line in \(\alpha\) passing through \(P\).`,
+            String.raw`The plane \(\alpha\) contains a line tangent to the sphere at \(P\).`,
+            String.raw`The distance from \(O\) to \(\alpha\) is positive.`,
+            String.raw`The plane \(\alpha\) does not contain any great circle of the sphere.`,
+            String.raw`The line through \(O\) and \(P\) is perpendicular to the plane \(\alpha\).`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q12 */
+        {
+          stem: String.raw`<p>A plane intersects a sphere of radius 13 cm at a distance of 5 cm from its center. Figure 3 shows a section through the center \(O\), the foot \(H\) of the perpendicular to the plane, and a point \(P\) on the circle of intersection. Find the area of the circular region bounded by the intersection.</p>`,
+          media: String.raw`<figure><img src="10-5-12.png" alt="Meridian section with center O, perpendicular foot H, and point P" /><figcaption>Figure 3</figcaption></figure>`,
+          choices: [
+            String.raw`\(169\pi\) cm<sup>2</sup>`,
+            String.raw`\(144\pi\) cm<sup>2</sup>`,
+            String.raw`\(64\pi\) cm<sup>2</sup>`,
+            String.raw`\(24\pi\) cm<sup>2</sup>`,
+            String.raw`\(194\pi\) cm<sup>2</sup>`,
+            String.raw`\(36\pi\) cm<sup>2</sup>`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q13 */
+        {
+          stem: String.raw`<p>A plane intersects a sphere of radius 17 cm in a circle whose diameter is 16 cm. Determine the distance from the center of the sphere to the plane.</p>`,
+          choices: [
+            String.raw`\(\sqrt{33}\) cm`,
+            String.raw`\(9\) cm`,
+            String.raw`\(15\) cm`,
+            String.raw`\(\sqrt{353}\) cm`,
+            String.raw`\(8\) cm`,
+            String.raw`\(1\) cm`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q14 */
+        {
+          stem: String.raw`<p>Consider the following statements about circular sections of a sphere.</p><ol type="I"><li>All great circles of the sphere are congruent.</li><li>Any two distinct great circles of the sphere intersect at the endpoints of a diameter.</li><li>If two distinct circular sections are congruent, their planes must be parallel.</li><li>A circular section is a great circle if and only if its plane contains the center of the sphere.</li><li>A great circle has the largest possible circumference among circular sections of the sphere.</li></ol><p>Which statements are true?</p>`,
+          choices: [
+            String.raw`I, II, III and IV`,
+            String.raw`I, III, IV and V`,
+            String.raw`I, II and IV`,
+            String.raw`I, II, III, IV and V`,
+            String.raw`I, II, IV and V`,
+            String.raw`II, III and V`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q15 */
+        {
+          stem: String.raw`<p>Two parallel planes intersect a sphere of radius 13 cm. The circles of intersection have radii 5 cm and 12 cm. Determine all possible distances between the two planes.</p>`,
+          choices: [
+            String.raw`7 cm only`,
+            String.raw`17 cm only`,
+            String.raw`5 cm or 12 cm`,
+            String.raw`7 cm or 17 cm`,
+            String.raw`8 cm or 18 cm`,
+            String.raw`7 cm or 13 cm`
+          ],
+          choiceWrap: false
+        },
+
+        /* Q16 */
+        {
+          stem: String.raw`<p>One vertex of a cube is cut off by a plane intersecting the interiors of the three edges that meet at that vertex, and no other edges. Figure 4 illustrates the cut. The small piece containing that vertex is discarded. Determine the number of vertices, edges and faces of the remaining polyhedron, in that order.</p>`,
+          media: String.raw`<figure><img src="10-5-16.png" alt="Cube with one vertex marked for removal by a triangular cut" /><figcaption>Figure 4</figcaption></figure>`,
+          choices: [
+            String.raw`\((10,15,7)\)`,
+            String.raw`\((11,15,7)\)`,
+            String.raw`\((10,12,7)\)`,
+            String.raw`\((8,15,7)\)`,
+            String.raw`\((10,16,8)\)`,
+            String.raw`\((11,16,7)\)`
+          ],
+          choiceWrap: false
+        }
+      ]
+    };
+  </script>
+  <link rel="stylesheet" href="/math-homework/assets/core-rich.css" />
+  <script defer src="/math-homework/assets/core-rich.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div id="hw-root">Loading…</div>
+</body>
+</html>
