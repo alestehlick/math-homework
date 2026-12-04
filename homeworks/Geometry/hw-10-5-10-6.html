@@ -12,6 +12,8 @@
        All Q1–Q16 are model-authored from the teacher's description of the lessons
        and the approved 16-question proposal.
        Q1–Q2: counting and Euler's relation; Q3–Q4: proof invariants;
+       Revision: Q3–Q4 follow the teacher’s two-stage sequence of vertex, edge and face counts;
+       Q5 uses the teacher’s definition; Q6 uses the teacher’s face-count notation.
        Q5–Q8: regularity, classification inequality and incidence counting;
        Q9–Q11: relative positions, tangent theorem and converse;
        Q12–Q15: sections, great circles, and the two possible plane configurations;
@@ -61,43 +63,48 @@
 
         /* Q3 */
         {
-          stem: String.raw`<p>In the proof of Euler’s relation, the surface of a convex polyhedron is represented by a connected planar graph. The exterior region is counted as one face. An edge separating two distinct regions is erased, merging the regions into one, while its endpoints are retained. Which statement correctly describes the change?</p>`,
+          stem: String.raw`<p>In the proof of Euler’s relation, a convex polyhedron is represented by a connected planar graph. The exterior region is counted as one face. Initially the graph has \(v\) vertices, \(e\) edges and \(f\) faces.</p>
+          <p>Successively erase edges belonging to cycles, without erasing their endpoints. The numbers of vertices, edges and faces change as follows:</p>
+          \[\begin{array}{ccc}v&e&f\\v&e-1&f-1\\v&e-2&f-2\\\vdots&\vdots&\vdots\end{array}\]
+          <p>When no cycles remain, the graph is a tree. Which triple gives its numbers of vertices, edges and faces, in that order?</p>`,
           choices: [
-            String.raw`\(v\) is unchanged; \(e\) and \(f\) decrease by 1; \(v-e+f\) is unchanged.`,
-            String.raw`\(v\) and \(f\) are unchanged; \(e\) decreases by 1; \(v-e+f\) increases by 1.`,
-            String.raw`\(v\) is unchanged; \(e\) decreases by 1 and \(f\) increases by 1; \(v-e+f\) increases by 2.`,
-            String.raw`\(v\) decreases by 2, \(e\) decreases by 1 and \(f\) decreases by 1; \(v-e+f\) decreases by 2.`,
-            String.raw`\(v\) and \(e\) decrease by 1; \(f\) is unchanged; \(v-e+f\) is unchanged.`,
-            String.raw`\(v\) and \(e\) are unchanged; \(f\) decreases by 1; \(v-e+f\) decreases by 1.`
+            String.raw`\((v,\ e-(f-1),\ 1)\)`,
+            String.raw`\((v,\ e-f,\ 1)\)`,
+            String.raw`\((v,\ e-(f-1),\ 0)\)`,
+            String.raw`\((v-(f-1),\ e-(f-1),\ 1)\)`,
+            String.raw`\((v,\ e-1,\ 1)\)`,
+            String.raw`\((v,\ e-(f+1),\ 1)\)`
           ],
           choiceWrap: false
         },
 
         /* Q4 */
         {
-          stem: String.raw`<p>After successive erasures of edges in Euler’s proof, a tree is obtained. A vertex belonging to exactly one edge, such as \(A\) in Figure 2, is removed together with that edge. Which expression is unchanged under every such removal?</p>`,
+          stem: String.raw`<p>At the second stage of Euler’s proof, the tree has \(v\) vertices, \(e-(f-1)\) edges and one face. Successively remove an outer vertex (a vertex belonging to exactly one edge), such as \(A\) in Figure 2, together with its edge.</p>
+          \[\begin{array}{ccc}v&e-(f-1)&1\\v-1&e-(f-1)-1&1\\v-2&e-(f-1)-2&1\\\vdots&\vdots&\vdots\end{array}\]
+          <p>Continue until only one vertex remains. Which equation is obtained from the number of remaining edges?</p>`,
           media: String.raw`<figure><img src="10-5-4.png" alt="A tree with a terminal vertex A" /><figcaption>Figure 2</figcaption></figure>`,
           choices: [
-            String.raw`\(v+e\)`,
-            String.raw`\(2v-e\)`,
-            String.raw`\(ve\)`,
-            String.raw`\(v-e\)`,
-            String.raw`\(v-2e\)`,
-            String.raw`\(2e-v\)`
+            String.raw`\(e-(f-1)-(v-1)=1\)`,
+            String.raw`\(e-(f-1)-v=0\)`,
+            String.raw`\(e-(f-1)+(v-1)=0\)`,
+            String.raw`\(e-(f-1)-(v-1)=0\)`,
+            String.raw`\(e-(v-1)=0\)`,
+            String.raw`\(e-(f+1)-(v-1)=0\)`
           ],
           choiceWrap: false
         },
 
         /* Q5 */
         {
-          stem: String.raw`<p>Which condition characterizes a Platonic solid among convex polyhedra?</p>`,
+          stem: String.raw`<p>Which set of conditions characterizes a Platonic solid among convex polyhedra?</p>`,
           choices: [
-            String.raw`All faces are regular polygons, and all edges have the same length.`,
-            String.raw`All faces are congruent regular polygons, and the same number of faces meet at every vertex.`,
-            String.raw`All faces are congruent regular polygons, with no restriction on the number of faces meeting at each vertex.`,
-            String.raw`All faces are congruent polygons, not necessarily regular, and the same number of faces meet at every vertex.`,
-            String.raw`All faces are regular polygons, not necessarily congruent, and the same number of faces meet at every vertex.`,
-            String.raw`The same number of edges meet at every vertex, and every face has the same number of sides.`
+            String.raw`All faces are regular polygons with the same number of sides, but the number of edges meeting at a vertex may vary.`,
+            String.raw`All faces are regular polygons with the same number of sides, and the same number of edges meet at every vertex.`,
+            String.raw`All faces are regular polygons, and all edges have the same length, but the numbers of sides of the faces may vary.`,
+            String.raw`All faces have the same number of sides, and the same number of edges meet at every vertex, but the faces need not be regular polygons.`,
+            String.raw`All faces are regular polygons, and the same number of edges meet at every vertex, but the numbers of sides of the faces may vary.`,
+            String.raw`All faces have the same number of sides, and all edges have the same length, but the number of edges meeting at a vertex may vary.`
           ],
           choiceWrap: false
         },
