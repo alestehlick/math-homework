@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homework 10-6 and 10-10 — The Pythagorean Theorem and Radical Equations</title>
+  <script>
+    /* =========================
+   Homework 10-6 and 10-10 — The Pythagorean Theorem and Radical Equations
+   Class: Algebra1; adapted for Core-Rich.
+
+   REQUIRED SOURCE REFERENCES:
+   - Provided old Homework 10-6: local Q1, Q2, Q6, Q7, Q8, Q9, Q11, Q12.
+   - Provided old Homework 10-10: local Q1, Q2, Q4, Q5, Q9, Q10, Q12, Q13, Q14.
+   - Teacher's classroom description: numerical radicals are ordinary numbers;
+     isolate the radical containing the unknown, square, and test each candidate
+     in the original equation. Squaring can enlarge the solution set.
+   - Original textbook Type A/B/C exercise numbers were not supplied; the
+     references above use the old homework's local numbering, not textbook numbers.
+   - The final Q1–Q19 source mapping and major rework are recorded per question.
+   - All alternatives were newly composed or edited and checked for uniqueness.
+
+   IMAGE FILES:
+   - User-supplied figures: none (old shared triangle PNG was not supplied).
+   - Model-generated LaTeX figures: 10-6-2.png, 10-6-6.png, 10-6-8.png, 10-6-19.png.
+   - Embedded interactive constructions: none.
+   - Naming: the combined assignment uses 10-6 as the section prefix and
+     final local question numbers. PNG files live in the same folder as this HTML.
+   ========================= */
+    window.homeworkData = {
+      classId: "Algebra1",
+      id: "Homework 10-6 and 10-10",
+      title: "Homework 10-6 and 10-10 — The Pythagorean Theorem and Radical Equations",
+      graphics: String.raw``,
+      answerKey: ["C", "E", "A", "D", "F", "B", "E", "C", "D", "B", "F", "A", "E", "C", "D", "F", "B", "A", "C"],
+      questions: [
+        /* Q1. 10-6 Q1, rewritten with precise givens and new alternatives */
+        {
+
+          stem: String.raw`<p>The legs of a right triangle measure 4 cm and 5 cm. Find the length of its hypotenuse, in centimeters.</p>`,
+
+          choices: [
+            String.raw`\(\sqrt{29}\)`,
+            String.raw`\(\sqrt{40}\)`,
+            String.raw`\(\sqrt{41}\)`,
+            String.raw`\(\sqrt{45}\)`,
+            String.raw`\(\sqrt{32}\)`,
+            String.raw`\(\sqrt{50}\)`
+          ]
+
+        },
+
+        /* Q2. 10-6 Q11, reworked using lengths 6 and 10 (cf. Q6) */
+        {
+
+          stem: String.raw`<p>A ladder 10 m long rests against a vertical wall. Its lower end is 6 m from the wall, on horizontal ground. How high above the ground is its upper end, in meters?</p>`,
+
+          media: String.raw`<figure><img src="10-6-2.png" alt="Ladder leaning against a vertical wall, with 10 m ladder, 6 m base and unknown height x." /><figcaption>Figure 1</figcaption></figure>`,
+
+          choices: [
+            String.raw`\(\sqrt{136}\)`,
+            String.raw`\(\sqrt{94}\)`,
+            String.raw`\(\sqrt{40}\)`,
+            String.raw`\(4\)`,
+            String.raw`\(8\)`,
+            String.raw`\(\sqrt{84}\)`
+          ]
+
+        },
+
+        /* Q3. 10-6 Q9, clarified that both given sides are legs */
+        {
+
+          stem: String.raw`<p>The legs of a right triangle measure \(3\) and \(\sqrt{7}\). Find the length of its hypotenuse.</p>`,
+
+          choices: [
+            String.raw`\(4\)`,
+            String.raw`\(\sqrt{9+\sqrt{7}}\)`,
+            String.raw`\(\sqrt{10}\)`,
+            String.raw`\(3+\sqrt{7}\)`,
+            String.raw`\(\sqrt{58}\)`,
+            String.raw`\(\sqrt{2}\)`
+          ]
+
+        },
+
+        /* Q4. 10-6 Q7–8, merged and expanded with a radical length */
+        {
+
+          stem: String.raw`<p>Consider three triangles with the following side lengths:</p><p>I. \(6,8,10\)</p><p>II. \(5,6,8\)</p><p>III. \(2,3,\sqrt{13}\)</p><p>Which of these triangles are right triangles?</p>`,
+
+          choiceWrap: false,
+
+          choices: [
+            String.raw`I only`,
+            String.raw`II only`,
+            String.raw`III only`,
+            String.raw`I and III only`,
+            String.raw`I and II only`,
+            String.raw`I, II and III`
+          ]
+
+        },
+
+        /* Q5. Model-authored: ambiguity about whether a known side is the hypotenuse */
+        {
+
+          stem: String.raw`<p>Two sides of a right triangle measure 5 cm and 12 cm. Determine all possible lengths of its third side, in centimeters.</p>`,
+
+          choiceWrap: false,
+
+          choices: [
+            String.raw`\(13\) only`,
+            String.raw`\(\sqrt{119}\) only`,
+            String.raw`\(7\) or \(17\)`,
+            String.raw`\(7\) or \(13\)`,
+            String.raw`\(\sqrt{119}\) or \(17\)`,
+            String.raw`\(13\) or \(\sqrt{119}\)`
+          ]
+
+        },
+
+        /* Q6. Model-authored generalization of 10-6 Q2 */
+        {
+
+          stem: String.raw`<p>A square has side length \(a\). Express the length \(d\) of its diagonal in terms of \(a\).</p>`,
+
+          media: String.raw`<figure><img src="10-6-6.png" alt="Square with side length a and diagonal d." /><figcaption>Figure 2</figcaption></figure>`,
+
+          choices: [
+            String.raw`\(2a\)`,
+            String.raw`\(a\sqrt{2}\)`,
+            String.raw`\(\sqrt{2a}\)`,
+            String.raw`\(\frac{a}{\sqrt{2}}\)`,
+            String.raw`\(a^2\sqrt{2}\)`,
+            String.raw`\(\sqrt{a^2+a}\)`
+          ]
+
+        },
+
+        /* Q7. Model-authored: translate geometrical conditions into an algebraic equation */
+        {
+
+          stem: String.raw`<p>The diagonal of a rectangle measures 13 cm. Its length is 7 cm greater than its width.</p><p>Let \(x\) be the width in centimeters. Which equation represents the given relation between the sides and the diagonal?</p>`,
+
+          choices: [
+            String.raw`\(x^2+(x-7)^2=169\)`,
+            String.raw`\((2x+7)^2=169\)`,
+            String.raw`\(x^2+7^2=169\)`,
+            String.raw`\(x^2+(x+7)^2=13\)`,
+            String.raw`\(x^2+(x+7)^2=169\)`,
+            String.raw`\(x^2+x^2+7^2=169\)`
+          ]
+
+        },
+
+        /* Q8. 10-6 Q12, revised to remove method giveaway and add a diagram */
+        {
+
+          stem: String.raw`<p>A rectangular box has length 15 cm, width 12 cm and height 9 cm. Find the length \(d\) of its space diagonal, in centimeters.</p>`,
+
+          media: String.raw`<figure><img src="10-6-8.png" alt="Rectangular box, 15 cm by 12 cm by 9 cm, with its space diagonal d highlighted." /><figcaption>Figure 3</figcaption></figure>`,
+
+          choices: [
+            String.raw`\(\sqrt{369}\)`,
+            String.raw`\(\sqrt{306}\)`,
+            String.raw`\(15\sqrt{2}\)`,
+            String.raw`\(15\)`,
+            String.raw`\(\sqrt{666}\)`,
+            String.raw`\(\sqrt{378}\)`
+          ]
+
+        },
+
+        /* Q9. 10-10 Q1–2, replaced by a contrast between a radical coefficient and a variable inside a radical */
+        {
+
+          stem: String.raw`<p>In the remaining questions, all equations are considered over the real numbers.</p><p>Solve the two equations:</p><p class="math">\(\text{I.}\quad \sqrt{3}\,x=6\)</p><p class="math">\(\text{II.}\quad \sqrt{3x}=6\)</p><p>Which pair gives the solutions of I and II, respectively?</p>`,
+
+          choices: [
+            String.raw`\((12,\,2\sqrt{3})\)`,
+            String.raw`\((2,\,12)\)`,
+            String.raw`\((2\sqrt{3},\,2\sqrt{3})\)`,
+            String.raw`\((2\sqrt{3},\,12)\)`,
+            String.raw`\((2\sqrt{3},\,2)\)`,
+            String.raw`\((6\sqrt{3},\,12)\)`
+          ]
+
+        },
+
+        /* Q10. Model-authored from teacher’s classroom example x=1: squaring may enlarge the solution set */
+        {
+
+          stem: String.raw`<p>Consider the equations:</p><p class="math">\(\text{I.}\quad 2x-3=5\)</p><p class="math">\(\text{II.}\quad (2x-3)^2=25\)</p><p>Which pair gives their respective solution sets over the real numbers?</p>`,
+
+          choices: [
+            String.raw`\(\{4\},\quad \{4\}\)`,
+            String.raw`\(\{4\},\quad \{-1,4\}\)`,
+            String.raw`\(\{-1,4\},\quad \{-1,4\}\)`,
+            String.raw`\(\{4\},\quad \{-4,4\}\)`,
+            String.raw`\(\{4\},\quad \{-1\}\)`,
+            String.raw`\(\{-1,4\},\quad \{4\}\)`
+          ]
+
+        },
+
+        /* Q11. 10-10 Q5, changed to yield a negative solution */
+        {
+
+          stem: String.raw`<p>Solve the equation. Test each solution obtained in the original equation.</p><p class="math">\(\sqrt{x+5}=2\)</p>`,
+
+          choiceWrap: false,
+
+          choices: [
+            String.raw`\(x=9\)`,
+            String.raw`\(x=-3\)`,
+            String.raw`\(x=1\)`,
+            String.raw`\(x=-9\)`,
+            String.raw`No real solution`,
+            String.raw`\(x=-1\)`
+          ]
+
+        },
+
+        /* Q12. 10-10 Q4, adapted to a shifted radicand */
+        {
+
+          stem: String.raw`<p>Solve the equation. Test each solution obtained in the original equation.</p><p class="math">\(\sqrt{x-4}=0\)</p>`,
+
+          choiceWrap: false,
+
+          choices: [
+            String.raw`\(x=4\)`,
+            String.raw`\(x=0\)`,
+            String.raw`\(x=-4\)`,
+            String.raw`\(x=2\)`,
+            String.raw`\(x=16\)`,
+            String.raw`No real solution`
+          ]
+
+        },
+
+        /* Q13. 10-10 Q9, retained */
+        {
+
+          stem: String.raw`<p>Solve the equation. Test each solution obtained in the original equation.</p><p class="math">\(7+2\sqrt{x}=17\)</p>`,
+
+          choices: [
+            String.raw`\(x=100\)`,
+            String.raw`\(x=50\)`,
+            String.raw`\(x=5\)`,
+            String.raw`\(x=9\)`,
+            String.raw`\(x=25\)`,
+            String.raw`\(x=\frac{289}{4}\)`
+          ]
+
+        },
+
+        /* Q14. 10-10 Q10, retained */
+        {
+
+          stem: String.raw`<p>Solve the equation. Test each solution obtained in the original equation.</p><p class="math">\(4+\sqrt{2x-3}=13\)</p>`,
+
+          choices: [
+            String.raw`\(x=39\)`,
+            String.raw`\(x=81\)`,
+            String.raw`\(x=42\)`,
+            String.raw`\(x=9\)`,
+            String.raw`\(x=21\)`,
+            String.raw`\(x=40\)`
+          ]
+
+        },
+
+        /* Q15. 10-10 Q12, retained as a no-solution case */
+        {
+
+          stem: String.raw`<p>Solve the equation. Test each solution obtained in the original equation.</p><p class="math">\(3+3\sqrt{x-1}=0\)</p>`,
+
+          choiceWrap: false,
+
+          choices: [
+            String.raw`\(x=2\)`,
+            String.raw`\(x=0\)`,
+            String.raw`\(x=1\)`,
+            String.raw`No real solution`,
+            String.raw`\(x=-1\)`,
+            String.raw`\(x=10\)`
+          ]
+
+        },
+
+        /* Q16. 10-10 Q13, retained */
+        {
+
+          stem: String.raw`<p>Solve the equation. Test each solution obtained in the original equation.</p><p class="math">\(2\sqrt{x}-5=\sqrt{x}+1\)</p>`,
+
+          choices: [
+            String.raw`\(x=6\)`,
+            String.raw`\(x=16\)`,
+            String.raw`\(x=9\)`,
+            String.raw`\(x=4\)`,
+            String.raw`\(x=\frac{16}{9}\)`,
+            String.raw`\(x=36\)`
+          ]
+
+        },
+
+        /* Q17. 10-10 Q14, simplified numerical data while preserving distinct radicals */
+        {
+
+          stem: String.raw`<p>Solve the equation. Test each solution obtained in the original equation.</p><p class="math">\(2\sqrt{x-1}=\sqrt{x+2}\)</p>`,
+
+          choices: [
+            String.raw`\(x=4\)`,
+            String.raw`\(x=2\)`,
+            String.raw`\(x=6\)`,
+            String.raw`\(x=\frac{2}{3}\)`,
+            String.raw`\(x=-2\)`,
+            String.raw`\(x=\frac{4}{3}\)`
+          ]
+
+        },
+
+        /* Q18. Model-authored: examine validity of candidates after squaring; factorization supplied to avoid requiring quadratic-solving proficiency */
+        {
+
+          stem: String.raw`<p>A student attempts to solve the equation</p><p class="math">\(\sqrt{x+1}=x-1\)</p><p>After squaring both sides and simplifying, the student obtains</p><p class="math">\(x(x-3)=0\)</p><p>The student concludes that the original equation has two solutions, 0 and 3. Which statement correctly assesses this conclusion?</p>`,
+
+          choiceWrap: false,
+
+          choices: [
+            String.raw`Only 3 is a solution, because 0 does not satisfy the original equation.`,
+            String.raw`Both values are solutions, because each makes \(x(x-3)\) equal to zero.`,
+            String.raw`Only 0 is a solution, because \(\sqrt{0+1}=-1\).`,
+            String.raw`Both values are solutions, because the square root is defined at both values.`,
+            String.raw`Neither value is a solution, because squaring may introduce additional solutions.`,
+            String.raw`Only 3 is a solution, because a variable appearing under a square root must be strictly positive.`
+          ]
+
+        },
+
+        /* Q19. Model-authored synthesis: algebraic solutions versus admissible geometric lengths, after 10-6 Q6 */
+        {
+
+          stem: String.raw`<p>One leg of a right triangle has length 6 and its hypotenuse has length 10. Let \(x\) denote the length of its other leg.</p><p>A student writes</p><p class="math">\(\sqrt{x^2+36}=10\)</p><p>After squaring and solving, the student obtains \(x=8\) or \(x=-8\). Which statement correctly describes the situation?</p>`,
+
+          media: String.raw`<figure><img src="10-6-19.png" alt="Right triangle with one leg 6, hypotenuse 10 and unknown leg x." /><figcaption>Figure 4</figcaption></figure>`,
+
+          choiceWrap: false,
+
+          choices: [
+            String.raw`Both values satisfy the original equation, so either value is admissible as the length of the leg.`,
+            String.raw`Only 8 satisfies the original equation; \(-8\) is a solution introduced by squaring.`,
+            String.raw`Both values satisfy the original equation, but only 8 is admissible as the length of the leg.`,
+            String.raw`Only 8 satisfies the squared equation, since \(x^2=64\) implies \(x=8\).`,
+            String.raw`Both values satisfy the original equation, so the given measurements do not uniquely determine the length of the leg.`,
+            String.raw`Neither value satisfies the original equation, because the square root in it cannot be removed by squaring.`
+          ]
+
+        }
+      ]
+    };
+  </script>
+  <link rel="stylesheet" href="/math-homework/assets/core-rich.css" />
+  <script defer src="/math-homework/assets/core-rich.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <div id="hw-root">Loading…</div>
+</body>
+</html>
