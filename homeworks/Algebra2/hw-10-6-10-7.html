@@ -18,6 +18,7 @@
    Language revision: precise descriptions of transformations and air/electromagnetic vibrations;
    Q7 and Q10 controls clarified. Mathematical content and answer key retained.
    No interval notation; direct questions precede guided applications.
+   Period restored in Q7–9, Q12–16, Q19 and Q22–23; Q12 introduces T = 2π/ω.
    Physics facts are supplied in the stems; angular frequency is the only frequency used in student-facing text.
    IMAGE FILES: no user-supplied images. Model-generated: 10-6-14.png (LaTeX/TikZ).
    Naming: chapter-section-final-question number for generated PNGs; source exercise number
@@ -114,33 +115,33 @@ window.homeworkData = {
       },
       /* Q7 */
       {
-        stem: String.raw`<p>In Figure 1, start at \(x=\frac\pi4\) and add \(2\pi\). The point makes one complete turn. A function is periodic if its graph repeats at equal horizontal distances. Which of the three function values are unchanged?</p>`,
+        stem: String.raw`<p>A function is periodic if its graph repeats at equal horizontal distances. Its period is the smallest positive such distance.</p><p>Use Figure 1 to compare the graphs of sine, cosine and tangent. What are their periods, in that order?</p>`,
         choiceWrap: false,
         choices: [
-          String.raw`Sine and cosine only.`,
-          String.raw`Tangent only.`,
-          String.raw`Sine, cosine and tangent.`,
-          String.raw`Sine and tangent only.`,
-          String.raw`Cosine and tangent only.`,
-          String.raw`None of the three.`
+          String.raw`\(\pi,\pi,2\pi\)`,
+          String.raw`\(2\pi,\pi,\pi\)`,
+          String.raw`\(2\pi,2\pi,\pi\)`,
+          String.raw`\(2\pi,2\pi,2\pi\)`,
+          String.raw`\(\pi,2\pi,\pi\)`,
+          String.raw`\(\pi,\pi,\pi\)`
         ]
       },
       /* Q8 */
       {
-        stem: String.raw`<p>The point on the unit circle for \(x=\frac\pi4\) is in the first quadrant. Add \(\pi\) to \(x\). What happens to sine and cosine?</p>`,
+        stem: String.raw`<p>Start at \(x=\frac\pi4\) on the unit circle and add \(\pi\). What happens to sine and cosine? Does this half-turn give a period of either function?</p>`,
         choiceWrap: false,
         choices: [
-          String.raw`Both values stay the same.`,
-          String.raw`Both values change sign.`,
-          String.raw`Sine changes sign; cosine stays the same.`,
-          String.raw`Cosine changes sign; sine stays the same.`,
-          String.raw`Both values become zero.`,
-          String.raw`The two values become undefined.`
+          String.raw`Both values stay the same; yes.`,
+          String.raw`Both values change sign; no.`,
+          String.raw`Sine changes sign; cosine stays the same; yes.`,
+          String.raw`Cosine changes sign; sine stays the same; yes.`,
+          String.raw`Both values change sign; yes.`,
+          String.raw`Both values become zero; no.`
         ]
       },
       /* Q9 */
       {
-        stem: String.raw`<p>Select Tangent in Figure 1. Compare the point on the circle and the line through the origin before and after adding \(\pi\) to \(x\). Why does the value of tangent repeat after a half-turn?</p>`,
+        stem: String.raw`<p>Select Tangent in Figure 1. Compare the point on the circle and the line through the origin before and after adding \(\pi\) to \(x\). Why is the period of tangent only \(\pi\), rather than \(2\pi\)?</p>`,
         choiceWrap: false,
         choices: [
           String.raw`After a half-turn, both coordinates change sign, but the line through the origin and the point stays the same.`,
@@ -180,33 +181,33 @@ window.homeworkData = {
       },
       /* Q12 */
       {
-        stem: String.raw`<p>Compare \(y=\cos x\) with \(y=\frac12\cos\left(\frac x2\right)\). How do the vertical and horizontal distances change from the first graph to the second? Use Figure 2 if needed.</p>`,
+        stem: String.raw`<p>For \(y=A\sin(\omega x)\) and \(y=A\cos(\omega x)\), one complete oscillation occurs when the angle \(\omega x\) increases by \(2\pi\). Thus \(\omega T=2\pi\), where \(T\) is the period, so \(T=\frac{2\pi}{\omega}\).</p><p>Find the amplitude and period of \(y=\frac12\cos\left(\frac x2\right)\), in that order. Check the graph in Figure 2.</p>`,
         choiceWrap: false,
         choices: [
-          String.raw`Vertical distances are halved; horizontal distances are doubled.`,
-          String.raw`Vertical distances are doubled; horizontal distances are halved.`,
-          String.raw`Both vertical and horizontal distances are halved.`,
-          String.raw`Both vertical and horizontal distances are doubled.`,
-          String.raw`Vertical distances are unchanged; horizontal distances are doubled.`,
-          String.raw`Vertical distances are halved; horizontal distances are unchanged.`
+          String.raw`\(\frac12,4\pi\)`,
+          String.raw`\(2,\pi\)`,
+          String.raw`\(\frac12,\pi\)`,
+          String.raw`\(2,4\pi\)`,
+          String.raw`\(\frac12,2\pi\)`,
+          String.raw`\(1,4\pi\)`
         ]
       },
       /* Q13 */
       {
-        stem: String.raw`<p>Consider \(y=3\cos\left(\frac32x\right)\). Find its range and angular frequency, in that order.</p>`,
+        stem: String.raw`<p>Consider \(y=3\cos\left(\frac32x\right)\). Find its range and period, in that order.</p>`,
         choiceWrap: false,
         choices: [
-          String.raw`\(-\frac32\le y\le\frac32\); \(3\)`,
-          String.raw`\(-3\le y\le 3\); \(3\)`,
-          String.raw`\(-\frac32\le y\le\frac32\); \(\frac32\)`,
-          String.raw`\(0\le y\le 3\); \(\frac32\)`,
-          String.raw`\(-3\le y\le 3\); \(\frac32\)`,
-          String.raw`\(-3\le y\le 3\); \(\frac23\)`
+          String.raw`\(-\frac32\le y\le\frac32\); \(\frac{4\pi}{3}\)`,
+          String.raw`\(-3\le y\le3\); \(3\pi\)`,
+          String.raw`\(-\frac32\le y\le\frac32\); \(3\pi\)`,
+          String.raw`\(0\le y\le3\); \(\frac{4\pi}{3}\)`,
+          String.raw`\(-3\le y\le3\); \(\frac{4\pi}{3}\)`,
+          String.raw`\(-3\le y\le3\); \(\frac{2\pi}{3}\)`
         ]
       },
       /* Q14 */
       {
-        stem: String.raw`<p>Which equation represents the graph in Figure 3? Observe its value at \(x=0\) and its amplitude. Check which equation also gives \(y=0\) at \(x=\pi\).</p>`,
+        stem: String.raw`<p>Which equation represents the graph in Figure 3? Read its amplitude and period from the graph. Use its value at \(x=0\) to decide whether it is a sine or cosine function.</p>`,
         media: String.raw`<figure><img src="10-6-14.png" alt="Graph: maximum 3 at x=0 and x=4π, minimum −3 at x=±2π, zeros at x=−π, π, 3π." style="width:100%;max-width:650px;height:auto"/><figcaption>Figure 3.</figcaption></figure>`,
         choiceWrap: false,
         choices: [
@@ -220,7 +221,7 @@ window.homeworkData = {
       },
       /* Q15 */
       {
-        stem: String.raw`<p>A function has the form \(y=A\sin(\omega x)\), with \(A&gt;0\) and \(\omega&gt;0\). Its range is \(-4\le y\le 4\). Its graph shows three complete oscillations from \(x=0\) to \(x=2\pi\). Find its equation.</p>`,
+        stem: String.raw`<p>A function has the form \(y=A\sin(\omega x)\), with \(A&gt;0\) and \(\omega&gt;0\). Its range is \(-4\le y\le 4\). Its period is \(\frac{2\pi}{3}\). Find its angular frequency, then its equation.</p>`,
         choiceWrap: false,
         choices: [
           String.raw`\(y=3\sin(4x)\)`,
@@ -233,15 +234,15 @@ window.homeworkData = {
       },
       /* Q16 */
       {
-        stem: String.raw`<p>Consider \(f(x)=3\sin(2x)\) and \(g(x)=3\cos(2x)\). Compare their amplitudes, angular frequencies and values at \(x=0\).</p>`,
+        stem: String.raw`<p>Consider \(f(x)=3\sin(2x)\) and \(g(x)=3\cos(2x)\). Compare their amplitudes, periods and values at \(x=0\).</p>`,
         choiceWrap: false,
         choices: [
-          String.raw`The amplitudes and angular frequencies are equal; \(f(0)=g(0)=0\).`,
-          String.raw`The amplitudes are equal; the angular frequencies are different.`,
-          String.raw`The angular frequencies are equal; the amplitudes are different.`,
-          String.raw`The amplitudes and angular frequencies are equal; \(f(0)=0\) and \(g(0)=3\).`,
-          String.raw`The amplitudes and angular frequencies are equal; \(f(0)=3\) and \(g(0)=0\).`,
-          String.raw`The amplitudes and angular frequencies are equal; \(f(0)=g(0)=3\).`
+          String.raw`The amplitudes and periods are equal; \(f(0)=g(0)=0\).`,
+          String.raw`The amplitudes are equal; the periods are different.`,
+          String.raw`The periods are equal; the amplitudes are different.`,
+          String.raw`The amplitudes and periods are equal; \(f(0)=0\) and \(g(0)=3\).`,
+          String.raw`The amplitudes and periods are equal; \(f(0)=3\) and \(g(0)=0\).`,
+          String.raw`The amplitudes and periods are equal; \(f(0)=g(0)=3\).`
         ]
       },
       /* Q17 */
@@ -273,13 +274,13 @@ window.homeworkData = {
       },
       /* Q19 */
       {
-        stem: String.raw`<p>The pressure variation of a sound is represented by \(p(t)=0.15\sin(660\pi t)\), where \(t\) is time in seconds. Which function represents a vibration with twice the amplitude and half the angular frequency?</p>`,
+        stem: String.raw`<p>The pressure variation of a sound is represented by \(p(t)=0.15\sin(660\pi t)\), where \(t\) is time in seconds. The period is the time required for one complete vibration. Which function represents a vibration with twice the amplitude and twice the period?</p>`,
         choiceWrap: false,
         choices: [
           String.raw`\(p(t)=0.30\sin(1320\pi t)\)`,
+          String.raw`\(p(t)=0.15\sin(330\pi t)\)`,
           String.raw`\(p(t)=0.075\sin(330\pi t)\)`,
           String.raw`\(p(t)=0.30\sin(660\pi t)\)`,
-          String.raw`\(p(t)=0.15\sin(330\pi t)\)`,
           String.raw`\(p(t)=0.30\sin(330\pi t)\)`,
           String.raw`\(p(t)=0.075\sin(1320\pi t)\)`
         ]
@@ -313,7 +314,7 @@ window.homeworkData = {
       },
       /* Q22 */
       {
-        stem: String.raw`<p>The pressure variation of a sound is represented by \(p(t)=A\sin(\omega t)\), where \(A&gt;0\), \(\omega&gt;0\) and \(t\) is time in seconds.</p><p>The graph first reaches its maximum of \(0.4\) at \(t=0.001\). Recall that sine first reaches its maximum of \(1\) at \(\frac\pi2\). Thus, \(\omega\cdot0.001=\frac\pi2\). Find the equation for the pressure variation.</p>`,
+        stem: String.raw`<p>The pressure variation of a sound is represented by \(p(t)=A\sin(\omega t)\), where \(A&gt;0\), \(\omega&gt;0\) and \(t\) is time in seconds.</p><p>The graph first reaches its maximum of \(0.4\) at \(t=0.001\) and reaches its next minimum at \(t=0.003\). The time from a maximum to the next minimum is half the period. Find the period, then use \(T=\frac{2\pi}{\omega}\) to determine the equation for the pressure variation.</p>`,
         choiceWrap: false,
         choices: [
           String.raw`\(p(t)=0.8\sin(500\pi t)\)`,
@@ -326,7 +327,7 @@ window.homeworkData = {
       },
       /* Q23 */
       {
-        stem: String.raw`<p>The function in Question 22 also has a minimum at \(t=0.003\). Now suppose we know only that a sine graph has a maximum of \(0.4\) at \(t=0.001\) and a minimum of \(-0.4\) at \(t=0.003\). The maximum need not be the first one.</p><p>Which of the following is another possible equation, different from your answer to Question 22? Substitute the two values of \(t\) to check.</p>`,
+        stem: String.raw`<p>Now suppose we know only that a sine graph has a maximum of \(0.4\) at \(t=0.001\) and a minimum of \(-0.4\) at \(t=0.003\). The maximum need not be the first one, and the minimum need not be the next minimum.</p><p>Which of the following is another possible equation, different from your answer to Question 22? Substitute the two values of \(t\) to check.</p>`,
         choiceWrap: false,
         choices: [
           String.raw`\(p(t)=0.4\sin(1000\pi t)\)`,
@@ -390,7 +391,7 @@ class TrigTrace extends HTMLElement{
 }
 customElements.define('hw-trig-trace',TrigTrace);
 class TrigTransform extends HTMLElement{
- connectedCallback(){const r=init(this,`<div class="controls"><label for="fn">Function</label><select id="fn"><option value="sin">Sine</option><option value="cos">Cosine</option></select><button id="reset" type="button">Reset</button></div><svg id="chart" viewBox="0 0 720 278" role="img" aria-label="Original and transformed trigonometric graphs on fixed axes"></svg><div class="controls"><label for="a">Amplitude A</label><input id="a" type="range" min="0.5" max="3" step="0.5" value="1"/><output id="av" class="value"></output></div><div class="controls"><label for="w">Angular frequency ω</label><input id="w" type="range" min="0.5" max="4" step="0.5" value="1"/><output id="wv" class="value"></output></div><div class="readout" id="values"></div><p class="note">The axes remain fixed. The dashed curve is the original function. Change one control at a time to see its effect on the shape.</p>`);if(!r)return;const $=id=>r.getElementById(id);const draw=()=>{const a=Number($('a').value),w=Number($('w').value),k=$('fn').value,X=x=>45+x/(4*PI)*655,Y=y=>140-35*y,base='#777',col=k==='sin'?S:C;let h='';for(let j=-3;j<=3;j++)h+=line(45,Y(j),700,Y(j),j===0?'#777':'#e5e5e5')+text(37,Y(j)+4,j,'text-anchor="end"');for(let j=0;j<=8;j++){const x=X(j*PI/2);h+=line(x,30,x,250,j===0?'#777':'#e5e5e5');if(j%2===0)h+=text(x,266,fmtPi(j/2),'text-anchor="middle"');}h+=line(45,Y(a),700,Y(a),col,1,'stroke-dasharray="3 4" opacity=".5"')+line(45,Y(-a),700,Y(-a),col,1,'stroke-dasharray="3 4" opacity=".5"');h+=curve(path(x=>fn(k,x),0,4*PI,X,Y),base,'stroke-dasharray="5 4"')+curve(path(x=>a*fn(k,w*x),0,4*PI,X,Y),col);h+=text(700,16,`y = ${a===1?'':a+' '}${k}(${w===1?'':w+' '}x)`,'text-anchor="end"');$('chart').innerHTML=h;$('av').textContent=num(a);$('wv').textContent=num(w);$('values').innerHTML=`<span>Range: ${num(-a)} ≤ y ≤ ${num(a)}</span>`;};$('a').oninput=draw;$('w').oninput=draw;$('fn').onchange=draw;$('reset').onclick=()=>{$('a').value=1;$('w').value=1;$('fn').value='sin';draw();};draw();}
+ connectedCallback(){const r=init(this,`<div class="controls"><label for="fn">Function</label><select id="fn"><option value="sin">Sine</option><option value="cos">Cosine</option></select><button id="reset" type="button">Reset</button></div><svg id="chart" viewBox="0 0 720 278" role="img" aria-label="Original and transformed trigonometric graphs on fixed axes"></svg><div class="controls"><label for="a">Amplitude A</label><input id="a" type="range" min="0.5" max="3" step="0.5" value="1"/><output id="av" class="value"></output></div><div class="controls"><label for="w">Angular frequency ω</label><input id="w" type="range" min="0.5" max="4" step="0.5" value="1"/><output id="wv" class="value"></output></div><div class="readout" id="values"></div><p class="note">The axes remain fixed. The dashed curve is the original function. Change one control at a time to see its effect on the shape.</p>`);if(!r)return;const $=id=>r.getElementById(id);const draw=()=>{const a=Number($('a').value),w=Number($('w').value),k=$('fn').value,X=x=>45+x/(4*PI)*655,Y=y=>140-35*y,base='#777',col=k==='sin'?S:C;let h='';for(let j=-3;j<=3;j++)h+=line(45,Y(j),700,Y(j),j===0?'#777':'#e5e5e5')+text(37,Y(j)+4,j,'text-anchor="end"');for(let j=0;j<=8;j++){const x=X(j*PI/2);h+=line(x,30,x,250,j===0?'#777':'#e5e5e5');if(j%2===0)h+=text(x,266,fmtPi(j/2),'text-anchor="middle"');}h+=line(45,Y(a),700,Y(a),col,1,'stroke-dasharray="3 4" opacity=".5"')+line(45,Y(-a),700,Y(-a),col,1,'stroke-dasharray="3 4" opacity=".5"');h+=curve(path(x=>fn(k,x),0,4*PI,X,Y),base,'stroke-dasharray="5 4"')+curve(path(x=>a*fn(k,w*x),0,4*PI,X,Y),col);h+=text(700,16,`y = ${a===1?'':a+' '}${k}(${w===1?'':w+' '}x)`,'text-anchor="end"');$('chart').innerHTML=h;$('av').textContent=num(a);$('wv').textContent=num(w);$('values').innerHTML=`<span>Range: ${num(-a)} ≤ y ≤ ${num(a)}</span><span>Period: ${exactPi(4,Math.round(2*w))}</span>`;};$('a').oninput=draw;$('w').oninput=draw;$('fn').onchange=draw;$('reset').onclick=()=>{$('a').value=1;$('w').value=1;$('fn').value='sin';draw();};draw();}
 }
 customElements.define('hw-trig-transform',TrigTransform);
 class ToneLab extends HTMLElement{
